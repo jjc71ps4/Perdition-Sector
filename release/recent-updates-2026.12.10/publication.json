@@ -1,0 +1,28 @@
+{
+  "tag": "updates-2026.12.10.1",
+  "assets": [
+    {
+      "name": "Perdition_Cambridge_Magnifier_v0.3.1_Part1.zip",
+      "bytes": 278633221,
+      "sha256": "222b49247a2030ced96af63153afeddc2fd2701d2d0b9e0c01977dbf762bc6bc",
+      "url": "https://github.com/jjc71ps4/Perdition-Sector/releases/download/updates-2026.12.10.1/Perdition_Cambridge_Magnifier_v0.3.1_Part1.zip"
+    },
+    {
+      "name": "Perdition_Cambridge_Magnifier_v0.3.1_Part2.zip",
+      "bytes": 137599164,
+      "sha256": "94eaadf5a36f8e68f5641c17a0312d1118ba6826b47b0a478f70ab31089f58e3",
+      "url": "https://github.com/jjc71ps4/Perdition-Sector/releases/download/updates-2026.12.10.1/Perdition_Cambridge_Magnifier_v0.3.1_Part2.zip"
+    },
+    {
+      "name": "Perdition_Sector_Installer_v0.2.6-beta.1_Beta.zip",
+      "bytes": 6343720,
+      "sha256": "7e2880371d9ece0f0d38f7af7893dbbf21fe541b50dc3e9ba5b04ae3c806ea88",
+      "url": "https://github.com/jjc71ps4/Perdition-Sector/releases/download/updates-2026.12.10.1/Perdition_Sector_Installer_v0.2.6-beta.1_Beta.zip"
+    }
+  ],
+  "base_archive_reuploaded": false,
+  "channel": "updates/beta-v2.json",
+  "workflow_run": "48676777270",
+  "source_commit": "bf049af339be06f2ef9e55aeaeae1d7aa04866cc",
+  "complete": true
+}
