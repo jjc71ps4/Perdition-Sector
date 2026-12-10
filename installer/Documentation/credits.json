@@ -1,0 +1,6152 @@
+{
+  "title": "Perdition Sector - Credits",
+  "generated_for": "Installer 0.2.6-beta.1",
+  "project_credits": [
+    "Faust - Perdition Sector concept, gameplay, campaign, integration and custom changes",
+    "Jug / Jugulator - project collaboration and local mod revisions"
+  ],
+  "entries": [
+    {
+      "mod": "1.2 Master Hotfix - Female Zombies",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Arroganz82"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/59293",
+      "nexus_mod_id": 59293,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "[ARR] FallEvil - Mega Zombie Pack.esp",
+          "name": "Arroganz82"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "4estGimp - Subways of the Commonwealth Precombines Fix .92",
+      "profile_state": "Enabled",
+      "authors": [
+        "4estGimp"
+      ],
+      "included_header_credits": [
+        "Recluse"
+      ],
+      "linked_contributors": [
+        {
+          "name": "DaltonTheWarlock",
+          "url": "https://www.nexusmods.com/users/2735326?tab=user+files"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/67619",
+      "nexus_mod_id": 67619,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/67619?tab=stats"
+        },
+        {
+          "type": "included plugin header",
+          "file": "AA Subways of the Commonwealth.esp",
+          "name": "Recluse"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "[FO4] MW2022 Outfit Pack",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "[KB-47] DC Police Faust Edit",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "MetalmonsterFNV's",
+          "url": "https://www.nexusmods.com/fallout4/users/7625395"
+        },
+        {
+          "name": "Radbeetle's",
+          "url": "https://www.nexusmods.com/fallout4/users/52817151"
+        },
+        {
+          "name": "LBraden's",
+          "url": "https://www.nexusmods.com/fallout4/users/2302439"
+        },
+        {
+          "name": "Cthulhuandme's",
+          "url": "https://www.nexusmods.com/fallout4/users/8687351"
+        },
+        {
+          "name": "ThoraldGM's",
+          "url": "https://www.nexusmods.com/fallout4/users/25268249"
+        }
+      ],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/52213",
+      "nexus_mod_id": 52213,
+      "provenance": [],
+      "attribution_status": "Local integration identified; original asset credits unresolved"
+    },
+    {
+      "mod": "[KB-47] SYNTHS 1.4",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "wapeddell"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "[KB-47]SYNTHS.esp",
+          "name": "wapeddell"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "[KB-47]-INSTITUTE 1.3",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "[KB-47]-ModernVehicles-V1.4",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Ma-1025"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "[KB-47]-ModernVehicles-V1.4.esp",
+          "name": "Ma-1025"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "[KB-47]Cait",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "[KB-47]GUNNERS Faust Edit",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Local integration identified; original asset credits unresolved"
+    },
+    {
+      "mod": "Active Effects on HUD",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Wolfmark"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/32735",
+      "nexus_mod_id": 32735,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "WmkActiveEffects.esp",
+          "name": "Wolfmark"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Address Library for F4SE Plugins",
+      "profile_state": "Enabled",
+      "authors": [
+        "Ryan"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/47327",
+      "nexus_mod_id": 47327,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/47327?BH=12"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Aggressive synth voice overhaul",
+      "profile_state": "Enabled",
+      "authors": [
+        "Ubercharge"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/2105",
+      "nexus_mod_id": 2105,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/2105?BH=1"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "AK74 Sound Replacer",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "AK74M - Assault Rifle",
+      "profile_state": "Enabled",
+      "authors": [
+        "FX0x01 - Ha_ru - Navaro - Vadim Spiridonov"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/21466",
+      "nexus_mod_id": 21466,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/21466?navtag=http%3A%2F%2Fwww.nexusmods.com%2Ffallout4%2Fajax%2Fmodimages%2F%3Fid%3D21466%26user%3D1%26gid%3D1151&pUp=1&selected_game=1151&tab=3"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "AKM Complex",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "i_code_i",
+          "url": "https://www.nexusmods.com/fallout4/users/46667028"
+        },
+        {
+          "name": "Millenia",
+          "url": "https://www.nexusmods.com/users/431125"
+        },
+        {
+          "name": "Team AsxasT",
+          "url": "https://www.nexusmods.com/fallout4/users/478884"
+        },
+        {
+          "name": "Ajhakra",
+          "url": "https://www.nexusmods.com/users/4374995"
+        },
+        {
+          "name": "Exotic",
+          "url": "https://www.nexusmods.com/fallout4/users/33082690"
+        },
+        {
+          "name": "Zachtan",
+          "url": "https://www.nexusmods.com/fallout4/users/23798399"
+        },
+        {
+          "name": "Triangulum",
+          "url": "https://www.nexusmods.com/users/70488648"
+        },
+        {
+          "name": "Heroic Pie",
+          "url": "https://www.nexusmods.com/fallout4/users/2990191"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/46179",
+      "nexus_mod_id": 46179,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "AKM Sound Replacer",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Alex's Male First Person Camera Height Fix",
+      "profile_state": "Enabled",
+      "authors": [
+        "Alex me lol"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/27582",
+      "nexus_mod_id": 27582,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/27582"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Armor and Weapon Keywords Community Resource (AWKCR)",
+      "profile_state": "Enabled",
+      "authors": [
+        "Gambit77 - Thirdstorm - Valdacil"
+      ],
+      "included_header_credits": [
+        "Gambit77 - Thirdstorm - Valdacil",
+        "ANDREWCX"
+      ],
+      "linked_contributors": [
+        {
+          "name": "Gambit77",
+          "url": "https://www.nexusmods.com/fallout4/users/2695294"
+        },
+        {
+          "name": "Valdacil",
+          "url": "https://www.nexusmods.com/fallout4/users/23176"
+        },
+        {
+          "name": "Thirdstorm",
+          "url": "https://www.nexusmods.com/fallout4/users/30287520"
+        },
+        {
+          "name": "AndrewCX",
+          "url": "https://www.nexusmods.com/fallout4/users/37855955"
+        },
+        {
+          "name": "Aldebaran90",
+          "url": "https://www.nexusmods.com/fallout4/users/9388143"
+        },
+        {
+          "name": "Stndmunki",
+          "url": "https://www.nexusmods.com/fallout4/users/2117112"
+        },
+        {
+          "name": "FadingSignal",
+          "url": "https://www.nexusmods.com/fallout4/users/2546964"
+        },
+        {
+          "name": "KKtheBeast",
+          "url": "https://www.nexusmods.com/fallout4/users/6194747"
+        },
+        {
+          "name": "BenEphla",
+          "url": "https://www.nexusmods.com/fallout4/users/3626807"
+        },
+        {
+          "name": "KingTobbe",
+          "url": "https://www.nexusmods.com/fallout4/users/15964729"
+        },
+        {
+          "name": "Wanamingo",
+          "url": "https://www.nexusmods.com/fallout4/users/4791731"
+        },
+        {
+          "name": "LoneRaptor",
+          "url": "https://www.nexusmods.com/fallout4/users/35654095"
+        },
+        {
+          "name": "Leldorado",
+          "url": "https://www.nexusmods.com/fallout4/users/45460092"
+        },
+        {
+          "name": "Chucksteel",
+          "url": "https://www.nexusmods.com/fallout4/users/981385"
+        },
+        {
+          "name": "DrDanzel",
+          "url": "https://www.nexusmods.com/fallout4/users/935126"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/6091",
+      "nexus_mod_id": 6091,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/6091"
+        },
+        {
+          "type": "included plugin header",
+          "file": "ArmorKeywords.esm",
+          "name": "Gambit77 - Thirdstorm - Valdacil"
+        },
+        {
+          "type": "included plugin header",
+          "file": "clothingoverhaul.esp",
+          "name": "ANDREWCX"
+        },
+        {
+          "type": "included plugin header",
+          "file": "ClothingOverhaulSP_XB1_PC.esp",
+          "name": "ANDREWCX"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Armorsmith Extended",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Gambit77"
+      ],
+      "linked_contributors": [
+        {
+          "name": "wax2k",
+          "url": "https://www.nexusmods.com/fallout4/users/1362252"
+        },
+        {
+          "name": "aarlandsun",
+          "url": "https://www.nexusmods.com/fallout4/users/1570471"
+        },
+        {
+          "name": "agentbrea",
+          "url": "https://www.nexusmods.com/fallout4/users/2591679"
+        },
+        {
+          "name": "aothfezim",
+          "url": "https://www.nexusmods.com/fallout4/users/6777035"
+        },
+        {
+          "name": "Azrative",
+          "url": "https://www.nexusmods.com/fallout4/users/3126157"
+        },
+        {
+          "name": "BMXNinja",
+          "url": "https://www.nexusmods.com/fallout4/users/2581480"
+        },
+        {
+          "name": "DanteMcGee",
+          "url": "https://www.nexusmods.com/fallout4/users/2318622"
+        },
+        {
+          "name": "dheidland",
+          "url": "https://www.nexusmods.com/fallout4/users/1422388"
+        },
+        {
+          "name": "wildgravity",
+          "url": "https://www.nexusmods.com/fallout4/users/4002544"
+        },
+        {
+          "name": "StuykGaming",
+          "url": "https://www.nexusmods.com/fallout4/users/28106730"
+        },
+        {
+          "name": "frogs345",
+          "url": "https://www.nexusmods.com/fallout4/users/546441"
+        },
+        {
+          "name": "nhimkoko",
+          "url": "https://www.nexusmods.com/fallout4/users/29062980"
+        },
+        {
+          "name": "SomberX",
+          "url": "https://www.nexusmods.com/fallout4/users/2331608"
+        },
+        {
+          "name": "cat_woman1989",
+          "url": "https://www.nexusmods.com/fallout4/users/161392"
+        },
+        {
+          "name": "Genaeve",
+          "url": "https://www.nexusmods.com/fallout4/users/2621799"
+        },
+        {
+          "name": "Elianora",
+          "url": "https://www.nexusmods.com/fallout4/users/3231858"
+        },
+        {
+          "name": "Jigodie",
+          "url": "https://www.nexusmods.com/fallout4/users/2433345"
+        },
+        {
+          "name": "Ousnius",
+          "url": "https://www.nexusmods.com/fallout4/users/4291759"
+        },
+        {
+          "name": "zalteredbeastz",
+          "url": "https://www.nexusmods.com/fallout4/users/27050889"
+        },
+        {
+          "name": "InsanitySorrow",
+          "url": "https://www.nexusmods.com/skyrim/users/258945"
+        },
+        {
+          "name": "Nonow",
+          "url": "https://www.nexusmods.com/fallout4/users/5665956"
+        },
+        {
+          "name": "Rakul",
+          "url": "https://www.nexusmods.com/fallout4/users/17784485"
+        },
+        {
+          "name": "Jerros",
+          "url": "https://www.nexusmods.com/fallout4/users/103363"
+        },
+        {
+          "name": "Crimsomrider",
+          "url": "https://www.nexusmods.com/fallout4/users/4094222"
+        },
+        {
+          "name": "Calyps",
+          "url": "https://www.nexusmods.com/fallout4/users/1006539"
+        },
+        {
+          "name": "nsk13",
+          "url": "https://www.nexusmods.com/fallout4/users/3373573"
+        },
+        {
+          "name": "Nivea",
+          "url": "https://www.nexusmods.com/fallout4/users/55918"
+        },
+        {
+          "name": "Eferas",
+          "url": "https://www.nexusmods.com/fallout4/users/2396222"
+        },
+        {
+          "name": "Hothtrooper44",
+          "url": "https://www.nexusmods.com/fallout4/users/3656551"
+        },
+        {
+          "name": "guffeh",
+          "url": "https://www.nexusmods.com/fallout4/users/166714"
+        },
+        {
+          "name": "LOrdOfWar",
+          "url": "https://www.nexusmods.com/fallout4/users/3100441"
+        },
+        {
+          "name": "jet4571",
+          "url": "https://www.nexusmods.com/fallout4/users/2811323"
+        },
+        {
+          "name": "TotalMeltdown",
+          "url": "https://www.nexusmods.com/fallout4/users/2588518"
+        },
+        {
+          "name": "Aldebaran90",
+          "url": "https://www.nexusmods.com/fallout4/users/9388143"
+        },
+        {
+          "name": "Voivre",
+          "url": "https://www.nexusmods.com/fallout4/users/1639043"
+        },
+        {
+          "name": "Ellise",
+          "url": "https://www.nexusmods.com/fallout4/users/2774739"
+        },
+        {
+          "name": "hifoo",
+          "url": "https://www.nexusmods.com/fallout4/users/910393"
+        },
+        {
+          "name": "ilordg",
+          "url": "https://www.nexusmods.com/fallout4/users/7155659"
+        },
+        {
+          "name": "Jordan1q2",
+          "url": "https://www.nexusmods.com/fallout4/users/5461280"
+        },
+        {
+          "name": "Lagrie",
+          "url": "https://www.nexusmods.com/fallout4/users/2230673"
+        },
+        {
+          "name": "vasstek",
+          "url": "https://www.nexusmods.com/fallout4/users/29066755"
+        },
+        {
+          "name": "unoctium",
+          "url": "https://www.nexusmods.com/fallout4/users/4108480"
+        },
+        {
+          "name": "siraxx",
+          "url": "https://www.nexusmods.com/fallout4/users/401675"
+        },
+        {
+          "name": "MadMAX713",
+          "url": "https://www.nexusmods.com/fallout4/users/3944292"
+        },
+        {
+          "name": "Crishark",
+          "url": "https://www.nexusmods.com/fallout4/users/6966047"
+        },
+        {
+          "name": "imAarwyn",
+          "url": "https://www.nexusmods.com/fallout4/users/9734839"
+        },
+        {
+          "name": "okido",
+          "url": "https://www.nexusmods.com/fallout4/users/1277217"
+        },
+        {
+          "name": "Endormoon",
+          "url": "https://www.nexusmods.com/fallout4/users/28835115"
+        },
+        {
+          "name": "andysan84",
+          "url": "https://www.nexusmods.com/fallout4/users/1912715"
+        },
+        {
+          "name": "Cedaie",
+          "url": "https://www.nexusmods.com/fallout4/users/66389"
+        },
+        {
+          "name": "RustyXXL",
+          "url": "https://www.nexusmods.com/fallout4/users/2870754"
+        },
+        {
+          "name": "brokefoot",
+          "url": "https://www.nexusmods.com/fallout4/users/3575696"
+        },
+        {
+          "name": "Echoes56560",
+          "url": "https://www.nexusmods.com/fallout4/users/29413390"
+        },
+        {
+          "name": "MaaroTakai",
+          "url": "https://www.nexusmods.com/fallout4/users/12068753"
+        },
+        {
+          "name": "cloud911",
+          "url": "https://www.nexusmods.com/fallout4/users/1080086"
+        },
+        {
+          "name": "SkyCrap",
+          "url": "https://www.nexusmods.com/fallout4/users/10034870"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/2228",
+      "nexus_mod_id": 2228,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "Armorsmith Extended.esp",
+          "name": "Gambit77"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Atom Cats Drag Race Start Fix",
+      "profile_state": "Enabled",
+      "authors": [
+        "Ablaze666"
+      ],
+      "included_header_credits": [
+        "Ablaze666"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/60137",
+      "nexus_mod_id": 60137,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/60137?tab=posts"
+        },
+        {
+          "type": "included plugin header",
+          "file": "AtomCatsDragRaceStartFix.esp",
+          "name": "Ablaze666"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Baka ScrapHeap - Script Memory Limit Expander",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/46340",
+      "nexus_mod_id": 46340,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Beretta",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "fadingsignal"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/34589",
+      "nexus_mod_id": 34589,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "BerettaM9FS.esl",
+          "name": "fadingsignal"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Better Console - F4SE",
+      "profile_state": "Enabled",
+      "authors": [
+        "Kassent"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "expired6978",
+          "url": "https://www.nexusmods.com/fallout4/users/2950481"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/26582",
+      "nexus_mod_id": 26582,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/26582?BH=1"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Biohazard Suit Redux - The Forged",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/64424",
+      "nexus_mod_id": 64424,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Biohazard Suit Redux Non Replacer",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/40686",
+      "nexus_mod_id": 40686,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Blood Mist Overhaul",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/44397",
+      "nexus_mod_id": 44397,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Boston FPS Fix - aka BostonDT PreVis-PreCombine",
+      "profile_state": "Enabled",
+      "authors": [
+        "BetaVirus"
+      ],
+      "included_header_credits": [
+        "BetaVirus"
+      ],
+      "linked_contributors": [
+        {
+          "name": "tekmage",
+          "url": "https://www.nexusmods.com/fallout4/users/758938"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/26286",
+      "nexus_mod_id": 26286,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/26286?source_placement=requirements"
+        },
+        {
+          "type": "included plugin header",
+          "file": "BostonFPSFixAIO.esp",
+          "name": "BetaVirus"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Boston FPS Fix - PRP Edition 034",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "BetaVirus, BenRierimanu"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/59021",
+      "nexus_mod_id": 59021,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "BostonFPSFixAIO.esp",
+          "name": "BetaVirus, BenRierimanu"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Brutal Death",
+      "profile_state": "Enabled",
+      "authors": [
+        "AnotherOne aka RetroPaladin"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "AnotherOne Mods",
+          "url": "https://www.nexusmods.com/users/63765346?tab=user+files"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/71356",
+      "nexus_mod_id": 71356,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/71356"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Buffout 4",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/47359",
+      "nexus_mod_id": 47359,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Bullet Counted Reload System (BCR)",
+      "profile_state": "Enabled",
+      "authors": [
+        "shavkacagarikia"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/41178",
+      "nexus_mod_id": 41178,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/41178?source_placement=requirements&tab=logs"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Bullet Impact Overhaul 2.1",
+      "profile_state": "Enabled",
+      "authors": [
+        "giammotto"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/64891",
+      "nexus_mod_id": 64891,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/64891?category=archived&tab=files"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Bullet in the Chamber",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "GELUXRUM and eclix"
+      ],
+      "linked_contributors": [
+        {
+          "name": "eclix",
+          "url": "https://www.nexusmods.com/fallout4/users/15474984"
+        },
+        {
+          "name": "ghostfc3s",
+          "url": "https://www.nexusmods.com/fallout4/users/1186272"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/65834",
+      "nexus_mod_id": 65834,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "Bullet in the Chamber.esp",
+          "name": "GELUXRUM and eclix"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Canary Save File Monitor",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "kinggath"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/44949",
+      "nexus_mod_id": 44949,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "CanarySaveFileMonitor.esl",
+          "name": "kinggath"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Cars Don't Explode",
+      "profile_state": "Enabled",
+      "authors": [
+        "SirFluffy23"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/67022",
+      "nexus_mod_id": 67022,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/67022?tab=files"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "CCCleaner",
+      "profile_state": "Enabled",
+      "authors": [
+        "Neanka"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/26592",
+      "nexus_mod_id": 26592,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/26592"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Chameleon Effect Adjustments",
+      "profile_state": "Enabled",
+      "authors": [
+        "trench8891"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "peterjanb",
+          "url": "https://www.nexusmods.com/fallout4/users/2807497"
+        },
+        {
+          "name": "tacitus59",
+          "url": "https://www.nexusmods.com/fallout4/users/91889"
+        },
+        {
+          "name": "freakeunt",
+          "url": "https://www.nexusmods.com/fallout4/users/8665741"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/49077",
+      "nexus_mod_id": 49077,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/49077"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Cheat Terminal",
+      "profile_state": "Optional / disabled",
+      "authors": [
+        "NexusAU and gir489"
+      ],
+      "included_header_credits": [
+        "gir489"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/13285",
+      "nexus_mod_id": 13285,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/13285?topic_id=8980128"
+        },
+        {
+          "type": "included plugin header",
+          "file": "CheatTerminal.esp",
+          "name": "gir489"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Cleaned Masters",
+      "profile_state": "Enabled",
+      "authors": [
+        "Bethesda Game Studios"
+      ],
+      "included_header_credits": [
+        "mlipari"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "DLCCoast.esm",
+          "name": "mlipari"
+        },
+        {
+          "type": "included plugin header",
+          "file": "DLCNukaWorld.esm",
+          "name": "mlipari"
+        },
+        {
+          "type": "included plugin header",
+          "file": "DLCRobot.esm",
+          "name": "mlipari"
+        },
+        {
+          "type": "included plugin header",
+          "file": "DLCworkshop01.esm",
+          "name": "mlipari"
+        },
+        {
+          "type": "included plugin header",
+          "file": "DLCworkshop02.esm",
+          "name": "mlipari"
+        },
+        {
+          "type": "included plugin header",
+          "file": "DLCworkshop03.esm",
+          "name": "mlipari"
+        },
+        {
+          "type": "Fallout 4 and DLC game masters"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "CocaMachine",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/75313",
+      "nexus_mod_id": 75313,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "CoD MW2 - Shadow Company Raiders",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/63893",
+      "nexus_mod_id": 63893,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Combined Combat XP (F4SE)",
+      "profile_state": "Enabled",
+      "authors": [
+        "lStewieAl - jellytajm"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/56650",
+      "nexus_mod_id": 56650,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/56650?tab=posts"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Conduit Connection Fix",
+      "profile_state": "Enabled",
+      "authors": [
+        "TWFH1"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/9342",
+      "nexus_mod_id": 9342,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/9342"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Console Commands Extender",
+      "profile_state": "Enabled",
+      "authors": [
+        "Ryan"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/47328",
+      "nexus_mod_id": 47328,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/47328"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Crafting Highlight Fix",
+      "profile_state": "Enabled",
+      "authors": [
+        "registrator2000"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/27479",
+      "nexus_mod_id": 27479,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/27479?BH=1"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Cryolator Cryo-Cell Fix",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/15985",
+      "nexus_mod_id": 15985,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Darker Ambience Plugin",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Greg (Gargorias) Manthey"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/22101",
+      "nexus_mod_id": 22101,
+      "provenance": [
+        {
+          "type": "included sibling plugin metadata for the same Nexus mod",
+          "nexus_id": 22101
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Deirdre Bugfix",
+      "profile_state": "Enabled",
+      "authors": [
+        "LucidLady - robotized"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/49271",
+      "nexus_mod_id": 49271,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/49271?tab=description"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Don't Lose Your Head",
+      "profile_state": "Enabled",
+      "authors": [
+        "PedroBears"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/14017",
+      "nexus_mod_id": 14017,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/14017"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Empty Sandbox - Cait companion (Faust Edit)",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/51031",
+      "nexus_mod_id": 51031,
+      "provenance": [],
+      "attribution_status": "Local integration identified; original asset credits unresolved"
+    },
+    {
+      "mod": "Equipment and Crafting Overhaul (ECO) 3.5.3",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Dank Rafft"
+      ],
+      "linked_contributors": [
+        {
+          "name": "CHECK OUT MY OTHER MODS",
+          "url": "https://www.nexusmods.com/fallout4/users/2547580?tab=user+files&sort_by=two_weeks_ratings"
+        },
+        {
+          "name": "SUPPORT ME IN CREATING MODS",
+          "url": "https://www.nexusmods.com/fallout4/users/2547580?tab=about+me"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/55503",
+      "nexus_mod_id": 55503,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "ECO.esp",
+          "name": "Dank Rafft"
+        },
+        {
+          "type": "included plugin header",
+          "file": "ECO_INNRoverride.esp",
+          "name": "Dank Rafft"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "ESP fix",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Blyatman"
+      ],
+      "linked_contributors": [
+        {
+          "name": "Kinzbern",
+          "url": "https://www.nexusmods.com/fallout4/users/7181266"
+        },
+        {
+          "name": "jmanumber1",
+          "url": "https://www.nexusmods.com/fallout4/users/3929345"
+        },
+        {
+          "name": "OhDeerSKR",
+          "url": "https://www.nexusmods.com/fallout4/users/2255593"
+        },
+        {
+          "name": "Wanaming0",
+          "url": "https://www.nexusmods.com/users/4791731"
+        },
+        {
+          "name": "Jray86",
+          "url": "https://www.nexusmods.com/fallout4/users/56171692"
+        },
+        {
+          "name": "LittleLight",
+          "url": "https://www.nexusmods.com/users/33082690?tab=about+me"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/56031",
+      "nexus_mod_id": 56031,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "[MW2R] Shadow Company.esp",
+          "name": "Blyatman"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Extended Dialogue Interface",
+      "profile_state": "Enabled",
+      "authors": [
+        "reg2k and Neanka"
+      ],
+      "included_header_credits": [
+        "The XDI Team"
+      ],
+      "linked_contributors": [
+        {
+          "name": "registrator2000",
+          "url": "https://www.nexusmods.com/fallout4/users/17152929/"
+        },
+        {
+          "name": "Neanka",
+          "url": "https://www.nexusmods.com/fallout4/users/6719842/"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/27216",
+      "nexus_mod_id": 27216,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/27216?tab=articles"
+        },
+        {
+          "type": "included plugin header",
+          "file": "XDI.esm",
+          "name": "The XDI Team"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "F4SE",
+      "profile_state": "Enabled",
+      "authors": [
+        "Ian Patterson (ianpatt)",
+        "Stephen Abel (behippo)",
+        "Brendan Borthwick (plb)",
+        "F4SE contributors"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://f4se.silverlock.org/",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included original f4se_readme.txt",
+          "file": "f4se_0_06_23/f4se_readme.txt"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "FallEvil - Mega Zombie Pack",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Arroganz82",
+        "Arroganz82 - vivec7 - ESKARN"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/59293",
+      "nexus_mod_id": 59293,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "[ARR] FallEvil - Mega Zombie Pack.esp",
+          "name": "Arroganz82"
+        },
+        {
+          "type": "included plugin header",
+          "file": "[ARR] MZP Far Harbor Patch.esp",
+          "name": "Arroganz82"
+        },
+        {
+          "type": "included plugin header",
+          "file": "[ARR] MZP Zombie Behaviour.esp",
+          "name": "Arroganz82 - vivec7 - ESKARN"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "FallEvil - Paleheads",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Arroganz"
+      ],
+      "linked_contributors": [
+        {
+          "name": "Ethnet",
+          "url": "https://www.nexusmods.com/users/24978669?tab=about+me"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/55426",
+      "nexus_mod_id": 55426,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "[ARR] FallEvil - Palehead.esp",
+          "name": "Arroganz"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Fallout Priority - f4se plugin",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/52515",
+      "nexus_mod_id": 52515,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "FallUI",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Freso"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/48758",
+      "nexus_mod_id": 48758,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "M8rDisablePipboyEffects.esp",
+          "name": "Freso"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "FallUI - Confirm Boxes",
+      "profile_state": "Enabled",
+      "authors": [
+        "m8r98a4f2"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/48958",
+      "nexus_mod_id": 48958,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/48958?BH=0&tab=description"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "FallUI - HUD",
+      "profile_state": "Enabled",
+      "authors": [
+        "m8r98a4f2"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/51813",
+      "nexus_mod_id": 51813,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/51813?BH=12&tab=description"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "FallUI - Icon Library",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/60579",
+      "nexus_mod_id": 60579,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "FallUI - Map",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "MasterLix",
+          "url": "https://www.nexusmods.com/fallout4/users/46870918"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/49920",
+      "nexus_mod_id": 49920,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "FallUI - Sleep and Wait",
+      "profile_state": "Enabled",
+      "authors": [
+        "m8r98a4f2"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/49070",
+      "nexus_mod_id": 49070,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/49070"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "FallUI - Workbench",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/49300",
+      "nexus_mod_id": 49300,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Far Harbor - Cliffs Edge Hotel Wall Rest Ring Lower Fixed",
+      "profile_state": "Enabled",
+      "authors": [
+        "MrTroubleMaker"
+      ],
+      "included_header_credits": [
+        "MrTroubleMaker"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/40230",
+      "nexus_mod_id": 40230,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/40230?file_id=162797&nmm=1&tab=requirements"
+        },
+        {
+          "type": "included plugin header",
+          "file": "MTM-CliffsEdgeHotelWallFix.esl",
+          "name": "MrTroubleMaker"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Faster Workbench Exit",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "CrySpearxvi",
+          "url": "https://www.nexusmods.com/fallout4/users/25110739"
+        },
+        {
+          "name": "Elaarie",
+          "url": "https://www.nexusmods.com/fallout4/users/174374001?tab=user+files"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/70013",
+      "nexus_mod_id": 70013,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Faust MK18 R3",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Local integration identified; original asset credits unresolved"
+    },
+    {
+      "mod": "Faust Weapon Replacer - Gamma Guns to AKM Complex",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/76399",
+      "nexus_mod_id": 76399,
+      "provenance": [],
+      "attribution_status": "Local integration identified; original asset credits unresolved"
+    },
+    {
+      "mod": "Fens Parkview Apartment Wall Fixed",
+      "profile_state": "Enabled",
+      "authors": [
+        "MrTroubleMaker"
+      ],
+      "included_header_credits": [
+        "MrTroubleMaker"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/40553",
+      "nexus_mod_id": 40553,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/40553?tab=images"
+        },
+        {
+          "type": "included plugin header",
+          "file": "MTM-FensParkviewApartmentWallFixed.esl",
+          "name": "MrTroubleMaker"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "FIS - The NEW FallUI Item Sorter",
+      "profile_state": "Enabled",
+      "authors": [
+        "m8r98a4f2"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/60580",
+      "nexus_mod_id": 60580,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/60580?BH=3"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Fixed flickering puddles",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Ablaze666"
+      ],
+      "linked_contributors": [
+        {
+          "name": "twizzOr",
+          "url": "https://www.nexusmods.com/fallout4/users/7494883"
+        },
+        {
+          "name": "Lystraeus",
+          "url": "https://www.nexusmods.com/fallout4/users/29323060"
+        },
+        {
+          "name": "ossumpossum",
+          "url": "https://www.nexusmods.com/fallout4/users/42172895"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/46787",
+      "nexus_mod_id": 46787,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "Fixed flickering puddles.esp",
+          "name": "Ablaze666"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Flicker Fixer ESL v5.8",
+      "profile_state": "Enabled",
+      "authors": [
+        "Glass"
+      ],
+      "included_header_credits": [
+        "Glass"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/35720",
+      "nexus_mod_id": 35720,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/35720?tab=files"
+        },
+        {
+          "type": "included plugin header",
+          "file": "Flicker Fixer.esp",
+          "name": "Glass"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Flickering Roof Mesh Fix",
+      "profile_state": "Enabled",
+      "authors": [
+        "neeher"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/40861",
+      "nexus_mod_id": 40861,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/40861?tab=description"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "FN SCAR-H",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Subleader"
+      ],
+      "linked_contributors": [
+        {
+          "name": "Novafinch",
+          "url": "https://www.nexusmods.com/fallout4/users/38614105"
+        },
+        {
+          "name": "Britsy",
+          "url": "https://www.nexusmods.com/users/41820270"
+        },
+        {
+          "name": "Oh Beer",
+          "url": "https://www.nexusmods.com/fallout4/users/2255593"
+        },
+        {
+          "name": "Etcapra",
+          "url": "https://www.nexusmods.com/users/99629138"
+        },
+        {
+          "name": "SpongeBob",
+          "url": "https://www.nexusmods.com/fallout4/users/93044778"
+        },
+        {
+          "name": "Cyrisus",
+          "url": "https://www.nexusmods.com/users/29076435"
+        },
+        {
+          "name": "Crucidox",
+          "url": "https://www.nexusmods.com/fallout4/users/66089061"
+        },
+        {
+          "name": "Drifter",
+          "url": "https://www.nexusmods.com/users/56171692"
+        },
+        {
+          "name": "LittleLight",
+          "url": "https://www.nexusmods.com/fallout4/users/33082690"
+        },
+        {
+          "name": "Gordon",
+          "url": "https://www.nexusmods.com/users/32430455"
+        },
+        {
+          "name": "Arcades",
+          "url": "https://www.nexusmods.com/fallout4/users/36310940"
+        },
+        {
+          "name": "HeroicPie",
+          "url": "https://www.nexusmods.com/Users/2990191"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/56675",
+      "nexus_mod_id": 56675,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "FnScar.esp",
+          "name": "Subleader"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "FO4 SUN",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/3154",
+      "nexus_mod_id": 3154,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Fog Mesh",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "G19 Sound Replacer",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "G36 Complex",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/28443",
+      "nexus_mod_id": 28443,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Game Configuration Menu",
+      "profile_state": "Enabled",
+      "authors": [
+        "Zzyxzz"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/33759",
+      "nexus_mod_id": 33759,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/33759"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Garden of Eden Papyrus Script Extender 23.8 - Perdition",
+      "profile_state": "Enabled",
+      "authors": [
+        "LarannKiar"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/74160",
+      "nexus_mod_id": 74160,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/74160?tab=logs"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "GCM DLC Automatron",
+      "profile_state": "Enabled",
+      "authors": [
+        "Zzyxzz"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/33759",
+      "nexus_mod_id": 33759,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/33759"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "GCM DLC Far Harbor",
+      "profile_state": "Enabled",
+      "authors": [
+        "Zzyxzz"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/33759",
+      "nexus_mod_id": 33759,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/33759"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "GIAT FAMAS",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/44444",
+      "nexus_mod_id": 44444,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Glock 19x Pistol",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/44404",
+      "nexus_mod_id": 44404,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Gloomy Glass",
+      "profile_state": "Enabled",
+      "authors": [
+        "SpringHeelJon"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/62518",
+      "nexus_mod_id": 62518,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/62518"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Glowing Glass Fix",
+      "profile_state": "Enabled",
+      "authors": [
+        "Kouta554"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/43059",
+      "nexus_mod_id": 43059,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/43059"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Grab the Damn Mag",
+      "profile_state": "Enabled",
+      "authors": [
+        "Monkatraz"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/17299",
+      "nexus_mod_id": 17299,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/17299?tab=description"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Grasslands-Unhealthy",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Doodlezoid"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/11267",
+      "nexus_mod_id": 11267,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "Grasslands - Unhealthy.esp",
+          "name": "Doodlezoid"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Gunner Militia 1.1",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "Triangulum",
+          "url": "https://www.nexusmods.com/users/70488648"
+        },
+        {
+          "name": "Little Light",
+          "url": "https://www.nexusmods.com/users/33082690"
+        },
+        {
+          "name": "OhDeerSKR",
+          "url": "https://www.nexusmods.com/fallout4/users/2255593"
+        },
+        {
+          "name": "TrulyBritsy",
+          "url": "https://www.nexusmods.com/fallout4/users/41820270"
+        },
+        {
+          "name": "EvTital",
+          "url": "https://www.nexusmods.com/fallout4/users/52524006"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/67194",
+      "nexus_mod_id": 67194,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "High FPS Physics Fix",
+      "profile_state": "Enabled",
+      "authors": [
+        "Antonix35"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "R3zy",
+          "url": "https://www.nexusmods.com/skyrimspecialedition/users/36620665?tab=user+files"
+        },
+        {
+          "name": "SlavicPotato",
+          "url": "https://www.nexusmods.com/skyrimspecialedition/users/5217635?tab=user+files"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/44798",
+      "nexus_mod_id": 44798,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/44798?BH=0&tab=files"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "HK MP7",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "HyperX"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/37330",
+      "nexus_mod_id": 37330,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "MP7.esp",
+          "name": "HyperX"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "HK416 & L119A2 v0.15",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Hold to Sprint FO4",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/57731",
+      "nexus_mod_id": 57731,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Honey Badger",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "HyperX"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "AAC_HoneyBadger.esp",
+          "name": "HyperX"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Horrorghouls v2.2 Final release",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/37419",
+      "nexus_mod_id": 37419,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "HUDFramework",
+      "profile_state": "Enabled",
+      "authors": [
+        "registrator2000"
+      ],
+      "included_header_credits": [
+        "registrator2000"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/20309",
+      "nexus_mod_id": 20309,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/20309?tab=files"
+        },
+        {
+          "type": "included plugin header",
+          "file": "HUDFramework.esm",
+          "name": "registrator2000"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Hunting Shotgun",
+      "profile_state": "Enabled",
+      "authors": [
+        "Painter2099"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "hitman47101",
+          "url": "https://www.nexusmods.com/games/users/3502667/?"
+        },
+        {
+          "name": "a_blind_man",
+          "url": "https://www.nexusmods.com/fallout4/users/1143118/?"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/22516",
+      "nexus_mod_id": 22516,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/22516"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Hunting Shotgun Sound Replacer",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Immersive Animation Framework",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "AnotherOne and Octodecoy"
+      ],
+      "linked_contributors": [
+        {
+          "name": "octodecoy",
+          "url": "https://www.nexusmods.com/fallout4/users/12474761"
+        },
+        {
+          "name": "TroyIrving",
+          "url": "https://www.nexusmods.com/fallout4/users/1779335"
+        },
+        {
+          "name": "AnotherOne Mods",
+          "url": "https://www.nexusmods.com/users/63765346?tab=user+files"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/50555",
+      "nexus_mod_id": 50555,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "ImmersiveAnimationFramework.esp",
+          "name": "AnotherOne and Octodecoy"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Immersive Animations Update",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "AnotherOne and Octodecoy"
+      ],
+      "linked_contributors": [
+        {
+          "name": "octodecoy",
+          "url": "https://www.nexusmods.com/fallout4/users/12474761"
+        },
+        {
+          "name": "TroyIrving",
+          "url": "https://www.nexusmods.com/fallout4/users/1779335"
+        },
+        {
+          "name": "AnotherOne Mods",
+          "url": "https://www.nexusmods.com/users/63765346?tab=user+files"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/50555",
+      "nexus_mod_id": 50555,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "ImmersiveAnimationFramework.esp",
+          "name": "AnotherOne and Octodecoy"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Immersive Fallout Perdition",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Zana Daniel"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "Immersive Fallout - Movement (DLC).esp",
+          "name": "Zana Daniel"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Immersive HUD - iHUD",
+      "profile_state": "Enabled",
+      "authors": [
+        "Gopher"
+      ],
+      "included_header_credits": [
+        "Gopher"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/20830",
+      "nexus_mod_id": 20830,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/20830?source_placement=requirements"
+        },
+        {
+          "type": "included plugin header",
+          "file": "Immersive HUD.esp",
+          "name": "Gopher"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "IMVM - Far Harbor (Darker)",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "Carda",
+          "url": "https://www.nexusmods.com/fallout4/users/2323660/?"
+        },
+        {
+          "name": "ZeroByDivide",
+          "url": "https://www.nexusmods.com/fallout4/users/11380513/?"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/1215",
+      "nexus_mod_id": 1215,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "IMVR - Nuka World (Darker)",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "Carda",
+          "url": "https://www.nexusmods.com/fallout4/users/2323660/?"
+        },
+        {
+          "name": "ZeroByDivide",
+          "url": "https://www.nexusmods.com/fallout4/users/11380513/?"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/1215",
+      "nexus_mod_id": 1215,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Inspect Weapons",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Tooun"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "Inspectweapons.esl",
+          "name": "Tooun"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Intro Tweaks",
+      "profile_state": "Enabled",
+      "authors": [
+        "elr0y7"
+      ],
+      "included_header_credits": [
+        "elr0y7"
+      ],
+      "linked_contributors": [
+        {
+          "name": "ikotsu",
+          "url": "https://www.nexusmods.com/fallout4/users/3593118"
+        },
+        {
+          "name": "gyashaa",
+          "url": "https://www.nexusmods.com/fallout4/users/16745094"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/66876",
+      "nexus_mod_id": 66876,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/66876?tab=posts"
+        },
+        {
+          "type": "included plugin header",
+          "file": "IntroTweaks.esp",
+          "name": "elr0y7"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Legendary Radroach Fix",
+      "profile_state": "Enabled",
+      "authors": [
+        "Locnlol"
+      ],
+      "included_header_credits": [
+        "LocNLol"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/56281",
+      "nexus_mod_id": 56281,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/56281?source_placement=requirements&tab=description"
+        },
+        {
+          "type": "included plugin header",
+          "file": "lnl_radroach.esp",
+          "name": "LocNLol"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Level Cap 2.0",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/6838",
+      "nexus_mod_id": 6838,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Leveled Item Framework",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Dank Rafft"
+      ],
+      "linked_contributors": [
+        {
+          "name": "CHECK OUT MY OTHER MODS",
+          "url": "https://www.nexusmods.com/fallout4/users/2547580?tab=user+files&sort_by=two_weeks_ratings"
+        },
+        {
+          "name": "SUPPORT ME IN CREATING MODS",
+          "url": "https://www.nexusmods.com/fallout4/users/2547580?tab=about+me"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/63914",
+      "nexus_mod_id": 63914,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "LIF.esl",
+          "name": "Dank Rafft"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Lively's Keyword Resource",
+      "profile_state": "Enabled",
+      "authors": [
+        "Lively"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "Whisper",
+          "url": "https://www.nexusmods.com/fallout4/users/56190202?tab=user+files"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/51510",
+      "nexus_mod_id": 51510,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/51510"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Loading Screen Remover",
+      "profile_state": "Enabled",
+      "authors": [
+        "30b0"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "ElminsterAU",
+          "url": "https://www.nexusmods.com/users/167469"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/69842",
+      "nexus_mod_id": 69842,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/69842?tab=description"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "M1A Sound Replacer",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "M203",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Subreeder"
+      ],
+      "linked_contributors": [
+        {
+          "name": "Nova",
+          "url": "https://www.nexusmods.com/fallout4/users/38614105"
+        },
+        {
+          "name": "Oh Beer",
+          "url": "https://www.nexusmods.com/fallout4/users/2255593"
+        },
+        {
+          "name": "Etcapra",
+          "url": "https://www.nexusmods.com/users/99629138"
+        },
+        {
+          "name": "Crucidox",
+          "url": "https://www.nexusmods.com/fallout4/users/66089061"
+        },
+        {
+          "name": "Drifter",
+          "url": "https://www.nexusmods.com/users/56171692"
+        },
+        {
+          "name": "SpongeBob",
+          "url": "https://www.nexusmods.com/fallout4/users/93044778"
+        },
+        {
+          "name": "LittleLight",
+          "url": "https://www.nexusmods.com/fallout4/users/33082690"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/54964",
+      "nexus_mod_id": 54964,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "M203.esp",
+          "name": "Subreeder"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "M249",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "sayaheca"
+      ],
+      "linked_contributors": [
+        {
+          "name": "WARDADDY",
+          "url": "https://www.nexusmods.com/fallout4/users/38713035"
+        },
+        {
+          "name": "NOS96",
+          "url": "https://www.nexusmods.com/users/2310736"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/42628",
+      "nexus_mod_id": 42628,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "m249.esp",
+          "name": "sayaheca"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "MAIM",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "eclix"
+      ],
+      "linked_contributors": [
+        {
+          "name": "GELUXRUM",
+          "url": "https://www.nexusmods.com/fallout4/users/123422098"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/58964",
+      "nexus_mod_id": 58964,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "MAIM 2.esp",
+          "name": "eclix"
+        },
+        {
+          "type": "included plugin header",
+          "file": "MAIM Distributor.esp",
+          "name": "eclix"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "MAIM 2 Lite 0.1",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "eclix"
+      ],
+      "linked_contributors": [
+        {
+          "name": "GELUXRUM",
+          "url": "https://www.nexusmods.com/fallout4/users/123422098"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/58964",
+      "nexus_mod_id": 58964,
+      "provenance": [
+        {
+          "type": "included sibling plugin metadata for the same Nexus mod",
+          "nexus_id": 58964
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "MCM Booster",
+      "profile_state": "Enabled",
+      "authors": [
+        "m8r98a4f2"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/56997",
+      "nexus_mod_id": 56997,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/56997?tab=description"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "MCM Settings Manager",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/56195",
+      "nexus_mod_id": 56195,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "McMillan CS5",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "ajhakra"
+      ],
+      "linked_contributors": [
+        {
+          "name": "Steampunk755",
+          "url": "https://www.nexusmods.com/fallout4/users/8223712/?"
+        },
+        {
+          "name": "blackxteel",
+          "url": "https://www.nexusmods.com/fallout4/users/1257660/?"
+        },
+        {
+          "name": "NavaroBL",
+          "url": "https://www.nexusmods.com/fallout4/users/7140848/?"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/27739",
+      "nexus_mod_id": 27739,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "McMillanCS5.esp",
+          "name": "ajhakra"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "MCX Sound Replacer (Faust and Jug)",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits); Jug / Jugulator (local collaboration)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Local integration identified; original asset credits unresolved"
+    },
+    {
+      "mod": "Merged Fixes",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "Remade",
+          "url": "https://www.nexusmods.com/fallout4/users/43913757"
+        },
+        {
+          "name": "FoxHunter69",
+          "url": "https://www.nexusmods.com/fallout4/users/44783462"
+        },
+        {
+          "name": "mikazu",
+          "url": "https://www.nexusmods.com/fallout4/users/3979018"
+        },
+        {
+          "name": "rayhne",
+          "url": "https://www.nexusmods.com/fallout4/users/1443"
+        },
+        {
+          "name": "ApoAlaia",
+          "url": "https://www.nexusmods.com/fallout4/users/42077750"
+        },
+        {
+          "name": "PaleRiderx",
+          "url": "https://www.nexusmods.com/fallout4/users/7223620/?"
+        },
+        {
+          "name": "undeadrat",
+          "url": "https://www.nexusmods.com/fallout4/users/5862457"
+        },
+        {
+          "name": "ChutneyBadger",
+          "url": "https://www.nexusmods.com/fallout4/users/14302484"
+        },
+        {
+          "name": "Spawn1702",
+          "url": "https://www.nexusmods.com/fallout4/users/924865"
+        },
+        {
+          "name": "mupp3n",
+          "url": "https://www.nexusmods.com/fallout4/users/964755"
+        },
+        {
+          "name": "Aryius",
+          "url": "https://www.nexusmods.com/fallout4/users/1967614"
+        },
+        {
+          "name": "mailleweaver",
+          "url": "https://www.nexusmods.com/fallout4/users/829409"
+        },
+        {
+          "name": "Kiedra666",
+          "url": "https://www.nexusmods.com/fallout4/users/2420295"
+        },
+        {
+          "name": "kippOmen",
+          "url": "https://www.nexusmods.com/fallout4/users/40047740"
+        },
+        {
+          "name": "Venlafaxin",
+          "url": "https://www.nexusmods.com/fallout4/users/4751453"
+        },
+        {
+          "name": "Arcanant",
+          "url": "https://www.nexusmods.com/fallout4/users/1404767"
+        },
+        {
+          "name": "Kal_Choedan",
+          "url": "https://www.nexusmods.com/users/94138"
+        },
+        {
+          "name": "Ape75",
+          "url": "https://www.nexusmods.com/fallout4/users/27523485"
+        },
+        {
+          "name": "titostalokito",
+          "url": "https://www.nexusmods.com/fallout4/users/28787385"
+        },
+        {
+          "name": "Shevyi",
+          "url": "https://www.nexusmods.com/fallout4/users/128416"
+        },
+        {
+          "name": "popej",
+          "url": "https://www.nexusmods.com/fallout4/users/48160"
+        },
+        {
+          "name": "CrimsonKnight98",
+          "url": "https://www.nexusmods.com/users/45025067"
+        },
+        {
+          "name": "ImNotDexDex",
+          "url": "https://www.nexusmods.com/fallout4/users/20086574"
+        },
+        {
+          "name": "DrawVid",
+          "url": "https://www.nexusmods.com/fallout4/users/6919002"
+        },
+        {
+          "name": "Stejawiko",
+          "url": "https://www.nexusmods.com/users/7905251"
+        },
+        {
+          "name": "KhatsworthAlt",
+          "url": "https://www.nexusmods.com/users/39315475"
+        },
+        {
+          "name": "mrb783",
+          "url": "https://www.nexusmods.com/fallout4/users/35426850"
+        },
+        {
+          "name": "TGM2018",
+          "url": "https://www.nexusmods.com/fallout4/users/62008071"
+        },
+        {
+          "name": "ThatFeelIknowIt",
+          "url": "https://www.nexusmods.com/users/5479568"
+        },
+        {
+          "name": "Marayoor",
+          "url": "https://www.nexusmods.com/users/974655"
+        },
+        {
+          "name": "Schnips",
+          "url": "https://www.nexusmods.com/fallout4/users/9752060"
+        },
+        {
+          "name": "adamtasma",
+          "url": "https://www.nexusmods.com/fallout4/users/2549919"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/23556",
+      "nexus_mod_id": 23556,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Military-Grade Cartridges - 5.56",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/57854",
+      "nexus_mod_id": 57854,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Militia NVG ( No PMC Requirement )",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "Utherien",
+          "url": "https://www.nexusmods.com/fallout4/users/1891322"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/68833",
+      "nexus_mod_id": 68833,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "MIRV fix",
+      "profile_state": "Enabled",
+      "authors": [
+        "Bradster"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "khoover",
+          "url": "https://www.nexusmods.com/fallout4/users/257225"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/44870",
+      "nexus_mod_id": 44870,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/44870?tab=description"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Misty Pines Overhaul Faust",
+      "profile_state": "Enabled",
+      "authors": [
+        "MassShep"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/28990",
+      "nexus_mod_id": 28990,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/28990?tab=videos"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "MK18 - Side Aim Framework Patch (Redux)",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "MK18 Armory Project",
+      "profile_state": "Enabled",
+      "authors": [
+        "SalientPhantom - EtCapra"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/52424",
+      "nexus_mod_id": 52424,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/52424?source_placement=requirements&tab=posts"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "MK18 Armory Project Part Dos - Update",
+      "profile_state": "Enabled",
+      "authors": [
+        "SalientPhantom"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/65872",
+      "nexus_mod_id": 65872,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/65872?tab=files"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "MK18 Armory Project Part Tres - 1K",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/74328",
+      "nexus_mod_id": 74328,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "MK18 CQBR",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "HyperX"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/42000",
+      "nexus_mod_id": 42000,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "MK18.esp",
+          "name": "HyperX"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "MK18 CQBR Reloads System",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "HyperX"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/42000",
+      "nexus_mod_id": 42000,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "MK18.esp",
+          "name": "HyperX"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "MK18 Deluxe (Faust Edit)",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Drifter",
+        "Perdition Sector"
+      ],
+      "linked_contributors": [
+        {
+          "name": "OhDeerSKR",
+          "url": "https://www.nexusmods.com/fallout4/users/2255593"
+        },
+        {
+          "name": "Subleader",
+          "url": "https://www.nexusmods.com/fallout4/users/38602415"
+        },
+        {
+          "name": "HeroicPie",
+          "url": "https://www.nexusmods.com/Users/2990191"
+        },
+        {
+          "name": "ZachTan",
+          "url": "https://www.nexusmods.com/fallout4/users/23798399"
+        },
+        {
+          "name": "EtCapra",
+          "url": "https://www.nexusmods.com/users/99629138"
+        },
+        {
+          "name": "EvTital",
+          "url": "https://www.nexusmods.com/fallout4/users/52524006"
+        },
+        {
+          "name": "LittleLight",
+          "url": "https://www.nexusmods.com/fallout4/users/33082690"
+        }
+      ],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/52396",
+      "nexus_mod_id": 52396,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "MK18_Deluxe.esp",
+          "name": "Drifter"
+        },
+        {
+          "type": "included plugin header",
+          "file": "Perdition_NT4_Repaired.esp",
+          "name": "Perdition Sector"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "MK18 Sound Replacer (Faust and Jug Edit)",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits); Jug / Jugulator (local collaboration)",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/50605",
+      "nexus_mod_id": 50605,
+      "provenance": [],
+      "attribution_status": "Local integration identified; original asset credits unresolved"
+    },
+    {
+      "mod": "Mod Configuration Menu",
+      "profile_state": "Enabled",
+      "authors": [
+        "reg2k - Neanka - shadowslasher410"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "registrator2000",
+          "url": "https://www.nexusmods.com/fallout4/users/17152929/"
+        },
+        {
+          "name": "Neanka",
+          "url": "https://www.nexusmods.com/fallout4/users/6719842/"
+        },
+        {
+          "name": "shadowslasher410",
+          "url": "https://www.nexusmods.com/fallout4/users/5694891/"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/21497",
+      "nexus_mod_id": 21497,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/21497?tab=description"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Modern Weapon Replacers - All-In-One Pack - FOMOD Installer",
+      "profile_state": "Enabled",
+      "authors": [
+        "cyanide4suicide"
+      ],
+      "included_header_credits": [
+        "AnotherOne-RetroPaladin",
+        "HyperX",
+        "ajhakra"
+      ],
+      "linked_contributors": [
+        {
+          "name": "Click here to refer to the individual mod pages for each replacer",
+          "url": "https://www.nexusmods.com/fallout4/users/5071909?tab=user+files"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/33523",
+      "nexus_mod_id": 33523,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/33523?BH=0"
+        },
+        {
+          "type": "included plugin header",
+          "file": "Kedr.esp",
+          "name": "AnotherOne-RetroPaladin"
+        },
+        {
+          "type": "included plugin header",
+          "file": "M1A.esp",
+          "name": "HyperX"
+        },
+        {
+          "type": "included plugin header",
+          "file": "McMillanCS5.esp",
+          "name": "ajhakra"
+        },
+        {
+          "type": "included plugin header",
+          "file": "MK18.esp",
+          "name": "HyperX"
+        },
+        {
+          "type": "included plugin header",
+          "file": "MP-412.esp",
+          "name": "ajhakra"
+        },
+        {
+          "type": "included plugin header",
+          "file": "MP7.esp",
+          "name": "HyperX"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Molotov Replacement",
+      "profile_state": "Enabled",
+      "authors": [
+        "AlturDrake"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/12085",
+      "nexus_mod_id": 12085,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/12085"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "More Active AI",
+      "profile_state": "Enabled",
+      "authors": [
+        "Glass and SMB92"
+      ],
+      "included_header_credits": [
+        "SMB92"
+      ],
+      "linked_contributors": [
+        {
+          "name": "Glass's mods",
+          "url": "https://www.nexusmods.com/fallout4/users/37064115?tab=user+files"
+        },
+        {
+          "name": "SMB's mods",
+          "url": "https://www.nexusmods.com/users/4304289?tab=user+files"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/38662",
+      "nexus_mod_id": 38662,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/38662?tab=description"
+        },
+        {
+          "type": "included plugin header",
+          "file": "More Active AI.esp",
+          "name": "SMB92"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "More Feral Ghouls. A Zombie Mod",
+      "profile_state": "Enabled",
+      "authors": [
+        "Oynlen and DeathByKitty"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/43441",
+      "nexus_mod_id": 43441,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/43441?BH=2"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "More Rust - Washed Out Colours",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "Hudddd",
+          "url": "https://www.nexusmods.com/fallout4/users/43334457"
+        },
+        {
+          "name": "DoubleYouC",
+          "url": "https://www.nexusmods.com/fallout4/users/5045901"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/42388",
+      "nexus_mod_id": 42388,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Movement Speed Tweak - NPC Perdition",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Corpz"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/61599",
+      "nexus_mod_id": 61599,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "MOVTspeedTweak - NPC.esp",
+          "name": "Corpz"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "MP412",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "ajhakra"
+      ],
+      "linked_contributors": [
+        {
+          "name": "ajhakra(me)",
+          "url": "https://www.nexusmods.com/fallout4/users/4374995/?"
+        },
+        {
+          "name": "Shiny Hax(robersonb1)",
+          "url": "https://www.nexusmods.com/fallout4/users/6968084/?"
+        },
+        {
+          "name": "Nightcall(firetruckboy2)",
+          "url": "https://www.nexusmods.com/fallout4/users/11031818/?"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/21827",
+      "nexus_mod_id": 21827,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "MP-412.esp",
+          "name": "ajhakra"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "MP7 Sound Replacer",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Murdering Chainsaw",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/12102",
+      "nexus_mod_id": 12102,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "MW Krueger",
+      "profile_state": "Enabled",
+      "authors": [
+        "Activision Infinity Ward - Chefs Camp"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "Kinzbern",
+          "url": "https://www.nexusmods.com/fallout4/users/7181266"
+        },
+        {
+          "name": "jmanumber1",
+          "url": "https://www.nexusmods.com/fallout4/users/3929345"
+        },
+        {
+          "name": "OhDeerSKR",
+          "url": "https://www.nexusmods.com/fallout4/users/2255593"
+        },
+        {
+          "name": "Wanaming0",
+          "url": "https://www.nexusmods.com/users/4791731"
+        },
+        {
+          "name": "Neto",
+          "url": "https://www.nexusmods.com/fallout4/users/3798492"
+        },
+        {
+          "name": "georgem1010",
+          "url": "https://www.nexusmods.com/newvegas/users/19549744"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/46640",
+      "nexus_mod_id": 46640,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/46640?source_placement=requirements&tab=description"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "MW2R - Shadow Company Update 1 New Loadout",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Blyatman"
+      ],
+      "linked_contributors": [
+        {
+          "name": "Kinzbern",
+          "url": "https://www.nexusmods.com/fallout4/users/7181266"
+        },
+        {
+          "name": "jmanumber1",
+          "url": "https://www.nexusmods.com/fallout4/users/3929345"
+        },
+        {
+          "name": "OhDeerSKR",
+          "url": "https://www.nexusmods.com/fallout4/users/2255593"
+        },
+        {
+          "name": "Wanaming0",
+          "url": "https://www.nexusmods.com/users/4791731"
+        },
+        {
+          "name": "Jray86",
+          "url": "https://www.nexusmods.com/fallout4/users/56171692"
+        },
+        {
+          "name": "LittleLight",
+          "url": "https://www.nexusmods.com/users/33082690?tab=about+me"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/56031",
+      "nexus_mod_id": 56031,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "[MW2R] Shadow Company.esp",
+          "name": "Blyatman"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "No Bullet Tracers",
+      "profile_state": "Enabled",
+      "authors": [
+        "Bash001"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/48396",
+      "nexus_mod_id": 48396,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/48396"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "No more cash register sound",
+      "profile_state": "Enabled",
+      "authors": [
+        "LiquidBronze"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/100",
+      "nexus_mod_id": 100,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/100?Value=&tab=videos"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "No More Fake Puddles",
+      "profile_state": "Enabled",
+      "authors": [
+        "twizz0r"
+      ],
+      "included_header_credits": [
+        "Christopher Schneider aka twizz0r"
+      ],
+      "linked_contributors": [
+        {
+          "name": "ousnius",
+          "url": "https://www.nexusmods.com/fallout4/users/4291759"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/17850",
+      "nexus_mod_id": 17850,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/17850?tab=posts"
+        },
+        {
+          "type": "included plugin header",
+          "file": "No More Fake Puddles - Nuka World 1-0.esp",
+          "name": "Christopher Schneider aka twizz0r"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "No Power Armor Allowed",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "Sweet6Shooter",
+          "url": "https://www.nexusmods.com/fallout4/users/2443503"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/40700",
+      "nexus_mod_id": 40700,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "No VATS Overhaul",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/25428",
+      "nexus_mod_id": 25428,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "NPC Accuracy Revised Faust & Jugulator tweaks",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits); Jug / Jugulator (local collaboration)",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/58451",
+      "nexus_mod_id": 58451,
+      "provenance": [],
+      "attribution_status": "Local integration identified; original asset credits unresolved"
+    },
+    {
+      "mod": "NPC Drinking Fix",
+      "profile_state": "Enabled",
+      "authors": [
+        "Elzee"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/53980",
+      "nexus_mod_id": 53980,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/53980"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Nuka World Novatron Assaultron Torso Fix",
+      "profile_state": "Enabled",
+      "authors": [
+        "Thanatos001"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/18714",
+      "nexus_mod_id": 18714,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/18714?file_id=75939&nmm=1"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Nuka-World - Fixes the East Entrance to Nuka-Town USA near Fizztop Mountain",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "MrTroubleMaker"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/40513",
+      "nexus_mod_id": 40513,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "MTM-NukaTownEastArchwayFix.esl",
+          "name": "MrTroubleMaker"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Nuka-World - Garden Terrace Ceiling Fixed By Monorail",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "MrTroubleMaker"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/40513",
+      "nexus_mod_id": 40513,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "MTM-GardenTerraceCeilingFixedByMonorail.esl",
+          "name": "MrTroubleMaker"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "NukaCola and Beverages Chemist Fix",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/59508",
+      "nexus_mod_id": 59508,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "NukaCola and Beverages Fix",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/59508",
+      "nexus_mod_id": 59508,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Overlays Framework",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Scrivener07"
+      ],
+      "linked_contributors": [
+        {
+          "name": "Expired",
+          "url": "https://www.nexusmods.com/users/2950481"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/33347",
+      "nexus_mod_id": 33347,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "Overlays.esm",
+          "name": "Scrivener07"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "PANPC_Latest",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Perdition Cambridge Vehicle Cleanup - Test",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Perdition Sector"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "PSCambridgeCleanup.esp",
+          "name": "Perdition Sector"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Perdition Concord Optimization - Test",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Perdition Sector"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "PSConcordOptimization.esp",
+          "name": "Perdition Sector"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Perdition Gameplay Settings (Faust)",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Local integration identified; original asset credits unresolved"
+    },
+    {
+      "mod": "Perdition GPNVG Overlay - Test",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Faust"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "Perdition NVG White Phosphor.esp",
+          "name": "Faust"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Perdition Lexington Optimization - Test",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Perdition Sector"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "PSLexingtonOptimization.esp",
+          "name": "Perdition Sector"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Perdition Magnifier Toggle - Test",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Faust"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "Perdition Magnifier Toggle.esp",
+          "name": "Faust"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Perdition Menu",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Local integration identified; original asset credits unresolved"
+    },
+    {
+      "mod": "Perdition Momentary Flashlight - Test",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Faust"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "Perdition Momentary Flashlight.esp",
+          "name": "Faust"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Perdition New Game - Test",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Faust"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "Perdition New Game.esp",
+          "name": "Faust"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Perdition North End Visibility - Test",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Perdition Sector"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "Perdition North End Visibility - Test.esp",
+          "name": "Perdition Sector"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Perdition Preservation Shelter Removal - Test",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Perdition Sector"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "PSPreservationRemoval.esp",
+          "name": "Perdition Sector"
+        },
+        {
+          "type": "included plugin header",
+          "file": "PSShelterParentFix.esp",
+          "name": "Perdition Sector"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Perdition Sector Radio",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Local integration identified; original asset credits unresolved"
+    },
+    {
+      "mod": "Perdition Shoreline Vehicle Cleanup - Test",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Perdition Sector"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "PSShorelineCleanup.esp",
+          "name": "Perdition Sector"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Perdition Side Aim Startup Fix - Test",
+      "profile_state": "Optional / disabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Local integration identified; original asset credits unresolved"
+    },
+    {
+      "mod": "Perdition Soundtrack",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Local integration identified; original asset credits unresolved"
+    },
+    {
+      "mod": "Perdition_Intro",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Local integration identified; original asset credits unresolved"
+    },
+    {
+      "mod": "Perk VFX Removal",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Crimsomrider"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/24510",
+      "nexus_mod_id": 24510,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "Crimsomrider's Perk VFX Removal.esp",
+          "name": "Crimsomrider"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Persistent Volume Sliders",
+      "profile_state": "Enabled",
+      "authors": [
+        "spacefiddle"
+      ],
+      "included_header_credits": [
+        "spacefiddle"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/58416",
+      "nexus_mod_id": 58416,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/58416?source_placement=requirements"
+        },
+        {
+          "type": "included plugin header",
+          "file": "PersistentVolumeSliders.esp",
+          "name": "spacefiddle"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "PL-14",
+      "profile_state": "Enabled",
+      "authors": [
+        "Nova"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "Team AsxasT",
+          "url": "https://www.nexusmods.com/fallout4/users/478884"
+        },
+        {
+          "name": "Ajhakra",
+          "url": "https://www.nexusmods.com/users/4374995"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/42566",
+      "nexus_mod_id": 42566,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/42566"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Polluted Climate 1.08 (Perdition Faust Edition)",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "MandragoraSprouts"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/33774",
+      "nexus_mod_id": 33774,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "PollutedClimate.esp",
+          "name": "MandragoraSprouts"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Power Armor Ownership Fix (no more stealing)",
+      "profile_state": "Enabled",
+      "authors": [
+        "Valour549"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/52315",
+      "nexus_mod_id": 52315,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/52315"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "PP-91 Kedr",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "AnotherOne-RetroPaladin"
+      ],
+      "linked_contributors": [
+        {
+          "name": "wardaddy755",
+          "url": "https://www.nexusmods.com/fallout4/users/38713035"
+        },
+        {
+          "name": "AnotherOne Mods",
+          "url": "https://www.nexusmods.com/users/63765346?tab=user+files"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/52506",
+      "nexus_mod_id": 52506,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "Kedr.esp",
+          "name": "AnotherOne-RetroPaladin"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "PreWar Binoculars",
+      "profile_state": "Enabled",
+      "authors": [
+        "a_blind_man"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "ShadeAnimator",
+          "url": "https://www.nexusmods.com/fallout4/users/5591708/?"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/17819",
+      "nexus_mod_id": 17819,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/17819?source_placement=requirements&tab=posts"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "PrivateProfileRedirector F4 - Faster game start (INI file cacher)",
+      "profile_state": "Enabled",
+      "authors": [
+        "Karandra"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/33947",
+      "nexus_mod_id": 33947,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/33947"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Project Reality Footsteps FO4 1.7 BA2",
+      "profile_state": "Enabled",
+      "authors": [
+        "HULKHOD3N x PR BF2 DevTeam"
+      ],
+      "included_header_credits": [
+        "HULKHOD3N"
+      ],
+      "linked_contributors": [
+        {
+          "name": "Chikaws",
+          "url": "https://www.nexusmods.com/fallout4/users/35671850"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/35904",
+      "nexus_mod_id": 35904,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/35904?file_id=156467"
+        },
+        {
+          "type": "included plugin header",
+          "file": "Project Reality Footsteps FO4.esp",
+          "name": "HULKHOD3N"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "PS Seraphim Custom Outfit",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "PX4 Storm",
+      "profile_state": "Enabled",
+      "authors": [
+        "GaigeStorm"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/27681",
+      "nexus_mod_id": 27681,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/27681"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "QuickTrade Redux",
+      "profile_state": "Enabled",
+      "authors": [
+        "Dylbill"
+      ],
+      "included_header_credits": [
+        "registrator2000"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/41101",
+      "nexus_mod_id": 41101,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/41101?source_placement=requirements"
+        },
+        {
+          "type": "included plugin header",
+          "file": "QuickTrade.esp",
+          "name": "registrator2000"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Radiant Clouds and Fogs",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/735",
+      "nexus_mod_id": 735,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "RAW INPUT",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "IceKK"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/27019",
+      "nexus_mod_id": 27019,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "RAW INPUT.esp",
+          "name": "IceKK"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Realistic Blood Textures",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "L00"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/38494",
+      "nexus_mod_id": 38494,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "TrueBlood.esp",
+          "name": "L00"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Realistic Bullet Cracks Fix",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/20144",
+      "nexus_mod_id": 20144,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Realistic Ragdolls",
+      "profile_state": "Enabled",
+      "authors": [
+        "dDefinder"
+      ],
+      "included_header_credits": [
+        "dDefinder"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/5149",
+      "nexus_mod_id": 5149,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/5149?file_id=16802"
+        },
+        {
+          "type": "included plugin header",
+          "file": "dD-Realistic Ragdoll Force.esp",
+          "name": "dDefinder"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Recoil Shake and Low Ammo Sounds",
+      "profile_state": "Enabled",
+      "authors": [
+        "Elzee"
+      ],
+      "included_header_credits": [
+        "Elzee"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/54741",
+      "nexus_mod_id": 54741,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/54741?tab=logs"
+        },
+        {
+          "type": "included plugin header",
+          "file": "Elzee Recoil Shake.esp",
+          "name": "Elzee"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Remove Weapon Mods",
+      "profile_state": "Enabled",
+      "authors": [
+        "Narrrz"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/10267",
+      "nexus_mod_id": 10267,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/10267?tab=posts"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Reverb and Ambiance Overhaul - ALL DLC",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "mm137"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/10189",
+      "nexus_mod_id": 10189,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "Reverb and Ambiance Overhaul.esp",
+          "name": "mm137"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "River Fix",
+      "profile_state": "Enabled",
+      "authors": [
+        "Swyfter"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/36762",
+      "nexus_mod_id": 36762,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/36762?tab=description"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Roads Retexture",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "Oynlen",
+          "url": "https://www.nexusmods.com/fallout4/users/82235658"
+        },
+        {
+          "name": "Styrbiorn",
+          "url": "https://www.nexusmods.com/users/91836003?tab=about+me"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/71142",
+      "nexus_mod_id": 71142,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Russian Stimpack",
+      "profile_state": "Enabled",
+      "authors": [
+        "esteva2103"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/55170",
+      "nexus_mod_id": 55170,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/55170?tab=description"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Rusty Face Fix",
+      "profile_state": "Enabled",
+      "authors": [
+        "Seb263"
+      ],
+      "included_header_credits": [
+        "Seb263"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/31028",
+      "nexus_mod_id": 31028,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/31028?tab=files%27"
+        },
+        {
+          "type": "included plugin header",
+          "file": "Rusty Face Fix.esl",
+          "name": "Seb263"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "RUTex for MK18 (Replacer)",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "FX0x01 (HyperX)",
+          "url": "https://www.nexusmods.com/fallout4/users/36471565"
+        },
+        {
+          "name": "Donjunk (Neto)",
+          "url": "https://www.nexusmods.com/fallout4/users/3798492"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/38074",
+      "nexus_mod_id": 38074,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "S.T.A.L.K.E.R. Backpacks",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "ToaZen"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/48264",
+      "nexus_mod_id": 48264,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "STALKER_Backpack.esp",
+          "name": "ToaZen"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "SARmod Easy",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "TheStuka666"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/43123",
+      "nexus_mod_id": 43123,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "SARmod Easy Cooking.esp",
+          "name": "TheStuka666"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Satellite World Map Fixed",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "FloorBelow",
+          "url": "https://www.nexusmods.com/fallout4/users/2314089?tab=about+me"
+        },
+        {
+          "name": "FloorBelow",
+          "url": "https://www.nexusmods.com/fallout4/users/2314089"
+        },
+        {
+          "name": "Sakura9",
+          "url": "https://www.nexusmods.com/fallout4/users/44663592?tab=about+me"
+        },
+        {
+          "name": "ComradeMango76",
+          "url": "https://www.nexusmods.com/users/124779963"
+        },
+        {
+          "name": "Feyawen",
+          "url": "https://www.nexusmods.com/fallout4/users/4154782?tab=about+me"
+        },
+        {
+          "name": "Crimsomrider",
+          "url": "https://www.nexusmods.com/fallout4/users/4094222?tab=about+me"
+        },
+        {
+          "name": "saisei",
+          "url": "https://www.nexusmods.com/users/82552163"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/50927",
+      "nexus_mod_id": 50927,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Settlement Keywords Expanded v1.60",
+      "profile_state": "Enabled",
+      "authors": [
+        "Sharlikran"
+      ],
+      "included_header_credits": [
+        "Sharlikran"
+      ],
+      "linked_contributors": [
+        {
+          "name": "StuykGaming",
+          "url": "https://www.nexusmods.com/fallout4/users/28106730"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/12226",
+      "nexus_mod_id": 12226,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/12226?source_placement=requirements&tab=description"
+        },
+        {
+          "type": "included plugin header",
+          "file": "SettlementKeywords.esm",
+          "name": "Sharlikran"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Settlement Menu Manager",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "cadpnq"
+      ],
+      "linked_contributors": [
+        {
+          "name": "Whisper/Bionicyardiff",
+          "url": "https://www.nexusmods.com/fallout4/users/56190202?tab=user+files"
+        },
+        {
+          "name": "wscottling",
+          "url": "https://www.nexusmods.com/fallout4/users/27977030"
+        },
+        {
+          "name": "OpusGames",
+          "url": "https://www.nexusmods.com/games/users/32614565"
+        },
+        {
+          "name": "robboten",
+          "url": "https://www.nexusmods.com/fallout4/users/6386765"
+        },
+        {
+          "name": "Woodylicious",
+          "url": "https://www.nexusmods.com/fallout4/users/2037333"
+        },
+        {
+          "name": "wim95",
+          "url": "https://www.nexusmods.com/fallout4/users/1973417"
+        },
+        {
+          "name": "spacetimebender",
+          "url": "https://www.nexusmods.com/fallout4/users/45726682"
+        },
+        {
+          "name": "vronykah",
+          "url": "https://www.nexusmods.com/fallout4/users/41741235"
+        },
+        {
+          "name": "nomadwarmachine",
+          "url": "https://www.nexusmods.com/fallout4/users/10880023"
+        },
+        {
+          "name": "MunkySpunk",
+          "url": "https://www.nexusmods.com/fallout4/users/34367515"
+        },
+        {
+          "name": "Evanpox",
+          "url": "https://www.nexusmods.com/fallout4/users/28283990?tab=user+files"
+        },
+        {
+          "name": "DAmanding",
+          "url": "https://www.nexusmods.com/users/32180945"
+        },
+        {
+          "name": "TakahashiThePimp",
+          "url": "https://www.nexusmods.com/fallout4/users/12865100"
+        },
+        {
+          "name": "DInozaurz",
+          "url": "https://www.nexusmods.com/fallout4/users/23855544"
+        },
+        {
+          "name": "Antistar",
+          "url": "https://www.nexusmods.com/users/60908"
+        },
+        {
+          "name": "kopfjagger",
+          "url": "https://www.nexusmods.com/fallout4/users/50287141"
+        },
+        {
+          "name": "Vanguardascendant",
+          "url": "https://www.nexusmods.com/users/35281470?tab=user+files"
+        },
+        {
+          "name": "mde0815",
+          "url": "https://www.nexusmods.com/fallout4/users/590692"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/24204",
+      "nexus_mod_id": 24204,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "SettlementMenuManager.esp",
+          "name": "cadpnq"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Side Aim Framework",
+      "profile_state": "Enabled",
+      "authors": [
+        "Xi Fei Li (original Side Aim Framework)"
+      ],
+      "included_header_credits": [
+        "SigisFaithLeave"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "SideAim.esp",
+          "name": "SigisFaithLeave"
+        },
+        {
+          "type": "original framework attribution in supporting mod author notes",
+          "url": "https://www.nexusmods.com/fallout4/mods/65538"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "SIG MCX Virtus - ESP ONLY - NO TACTICAL RELOAD",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "By Ms.Valerie and Dr.Drifter"
+      ],
+      "linked_contributors": [
+        {
+          "name": "UrbanRanger88",
+          "url": "https://www.nexusmods.com/fallout4/users/123165388?tab=friends"
+        },
+        {
+          "name": "Drifter",
+          "url": "https://www.nexusmods.com/users/56171692"
+        },
+        {
+          "name": "Heroic",
+          "url": "https://www.nexusmods.com/users/2990191"
+        },
+        {
+          "name": "AbsoluteZero",
+          "url": "https://www.nexusmods.com/users/6941830"
+        },
+        {
+          "name": "Benis",
+          "url": "https://www.nexusmods.com/users/58755271"
+        },
+        {
+          "name": "Blyatman",
+          "url": "https://www.nexusmods.com/fallout4/users/7181266"
+        },
+        {
+          "name": "CRWREX",
+          "url": "https://www.nexusmods.com/users/1955055"
+        },
+        {
+          "name": "Majestic",
+          "url": "https://www.nexusmods.com/users/75193778"
+        },
+        {
+          "name": "Neto",
+          "url": "https://www.nexusmods.com/fallout4/users/3798492?tab=about+me"
+        },
+        {
+          "name": "Hyper",
+          "url": "https://www.nexusmods.com/fallout4/users/36471565"
+        },
+        {
+          "name": "Noodle",
+          "url": "https://www.nexusmods.com/fallout4/users/96899848"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/72477",
+      "nexus_mod_id": 72477,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "VD_SIGMCXVirtus.esp",
+          "name": "By Ms.Valerie and Dr.Drifter"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "SIG MCX VIRTUS - MAIN FILES ONLY",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "By Ms.Valerie and Dr.Drifter"
+      ],
+      "linked_contributors": [
+        {
+          "name": "UrbanRanger88",
+          "url": "https://www.nexusmods.com/fallout4/users/123165388?tab=friends"
+        },
+        {
+          "name": "Drifter",
+          "url": "https://www.nexusmods.com/users/56171692"
+        },
+        {
+          "name": "Heroic",
+          "url": "https://www.nexusmods.com/users/2990191"
+        },
+        {
+          "name": "AbsoluteZero",
+          "url": "https://www.nexusmods.com/users/6941830"
+        },
+        {
+          "name": "Benis",
+          "url": "https://www.nexusmods.com/users/58755271"
+        },
+        {
+          "name": "Blyatman",
+          "url": "https://www.nexusmods.com/fallout4/users/7181266"
+        },
+        {
+          "name": "CRWREX",
+          "url": "https://www.nexusmods.com/users/1955055"
+        },
+        {
+          "name": "Majestic",
+          "url": "https://www.nexusmods.com/users/75193778"
+        },
+        {
+          "name": "Neto",
+          "url": "https://www.nexusmods.com/fallout4/users/3798492?tab=about+me"
+        },
+        {
+          "name": "Hyper",
+          "url": "https://www.nexusmods.com/fallout4/users/36471565"
+        },
+        {
+          "name": "Noodle",
+          "url": "https://www.nexusmods.com/fallout4/users/96899848"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/72477",
+      "nexus_mod_id": 72477,
+      "provenance": [
+        {
+          "type": "included sibling plugin metadata for the same Nexus mod",
+          "nexus_id": 72477
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "SilentProtagonistF4SE",
+      "profile_state": "Enabled",
+      "authors": [
+        "carxt"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/61732",
+      "nexus_mod_id": 61732,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/61732?show_file=242325&tab=files"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Simple Attack Reaction Speed",
+      "profile_state": "Enabled",
+      "authors": [
+        "i3ncore"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/70754",
+      "nexus_mod_id": 70754,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/70754?tab=description"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Simple Attack Reactions - No Stagger Perk",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "seldalore"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/70629",
+      "nexus_mod_id": 70629,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "SimpleAttackReactions.esp",
+          "name": "seldalore"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Simple Bounties",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "Seddon4494",
+          "url": "https://www.nexusmods.com/fallout4/users/3945897"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/54842",
+      "nexus_mod_id": 54842,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Sinister Ambient Sound Main",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/46343",
+      "nexus_mod_id": 46343,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Sinister Ambient Sound Night Version",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/46343",
+      "nexus_mod_id": 46343,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "SKK Combat Stalkers - MCM Settings Menu",
+      "profile_state": "Enabled",
+      "authors": [
+        "m8r98a4f2"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/65337",
+      "nexus_mod_id": 65337,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/65337?tab=description"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "SKK Random Encounter Manager - MCM Settings Menu",
+      "profile_state": "Enabled",
+      "authors": [
+        "m8r98a4f2"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/56580",
+      "nexus_mod_id": 56580,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/56580?file_id=254172"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "SKK Random Encounters",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "SKK50"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/42081",
+      "nexus_mod_id": 42081,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "SKKRESystemManager.esp",
+          "name": "SKK50"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "SKKCombatStalkers-Perdition",
+      "profile_state": "Enabled",
+      "authors": [
+        "SKKmods"
+      ],
+      "included_header_credits": [
+        "SKK50"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/57842",
+      "nexus_mod_id": 57842,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/57842"
+        },
+        {
+          "type": "included sibling plugin metadata for the same Nexus mod",
+          "nexus_id": 57842
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "SKKCombatStalkers_26.1",
+      "profile_state": "Enabled",
+      "authors": [
+        "SKKmods"
+      ],
+      "included_header_credits": [
+        "SKK50"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/57842",
+      "nexus_mod_id": 57842,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/57842"
+        },
+        {
+          "type": "included plugin header",
+          "file": "SKKCombatStalkers.esp",
+          "name": "SKK50"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "SKKFastStartNewGame",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "SKK50"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/29227",
+      "nexus_mod_id": 29227,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "SKKFastStartNewGame.esp",
+          "name": "SKK50"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Slocum Joe Corporate HQ Reception Ceiling Fixed",
+      "profile_state": "Enabled",
+      "authors": [
+        "MrTroubleMaker"
+      ],
+      "included_header_credits": [
+        "MrTroubleMaker"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/40553",
+      "nexus_mod_id": 40553,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/40553?tab=images"
+        },
+        {
+          "type": "included plugin header",
+          "file": "MTM-SlocumJoeCorporateHQReceptionCeilingFixed.esl",
+          "name": "MrTroubleMaker"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "SPAS 12",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "sayaheca"
+      ],
+      "linked_contributors": [
+        {
+          "name": "WARDADDY",
+          "url": "https://www.nexusmods.com/fallout4/users/38713035"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/43414",
+      "nexus_mod_id": 43414,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "spas12.esp",
+          "name": "sayaheca"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Springfield Armory M1A",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "HyperX"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/41999",
+      "nexus_mod_id": 41999,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "M1A.esp",
+          "name": "HyperX"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Sprint Stuttering Fix Perdition",
+      "profile_state": "Enabled",
+      "authors": [
+        "AntoniX"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/47760",
+      "nexus_mod_id": 47760,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/47760?pk_campaign=nxm_social&pk_source=nexus+mods&tab=posts"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Standalone Workbenches",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Whisper"
+      ],
+      "linked_contributors": [
+        {
+          "name": "Vanguardascendant",
+          "url": "https://www.nexusmods.com/fallout4/users/35281470"
+        },
+        {
+          "name": "mfvicli",
+          "url": "https://www.nexusmods.com/fallout4/users/30516940"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/41832",
+      "nexus_mod_id": 41832,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "StandaloneWorkbenches.esl",
+          "name": "Whisper"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Steyr AUG - 1.0 - 2K",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "ShinyHaxorous",
+          "url": "https://www.nexusmods.com/fallout4/users/6968084"
+        },
+        {
+          "name": "Team AsxasT",
+          "url": "https://www.nexusmods.com/fallout4/users/478884"
+        },
+        {
+          "name": "Ajhakra",
+          "url": "https://www.nexusmods.com/users/4374995"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/43419",
+      "nexus_mod_id": 43419,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Steyr Aug Sound Replacer",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Subways of the Commonwealth",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Recluse"
+      ],
+      "linked_contributors": [
+        {
+          "name": "ghostfc3s",
+          "url": "https://www.nexusmods.com/fallout4/users/1186272"
+        },
+        {
+          "name": "Eaodor",
+          "url": "https://www.nexusmods.com/fallout4/users/25284114"
+        },
+        {
+          "name": "MadMAX713",
+          "url": "https://www.nexusmods.com/fallout4/users/3944292/?tb=mods&pUp=1"
+        },
+        {
+          "name": "Thuggysmurf",
+          "url": "https://www.nexusmods.com/fallout4/users/14313259"
+        },
+        {
+          "name": "Elianora",
+          "url": "https://www.nexusmods.com/fallout4/users/3231858/?"
+        },
+        {
+          "name": "dinozaurz",
+          "url": "https://www.nexusmods.com/fallout4/users/23855544"
+        },
+        {
+          "name": "Blazeda59",
+          "url": "https://www.nexusmods.com/fallout4/users/2365650/?"
+        },
+        {
+          "name": "Tamayo831",
+          "url": "https://www.nexusmods.com/fallout4/users/5139587/?"
+        },
+        {
+          "name": "zilav",
+          "url": "https://www.nexusmods.com/fallout4/users/156622"
+        },
+        {
+          "name": "jonwd7",
+          "url": "https://www.nexusmods.com/fallout4/users/2492841"
+        },
+        {
+          "name": "ousnius",
+          "url": "https://www.nexusmods.com/fallout4/users/4291759"
+        },
+        {
+          "name": "greentea101",
+          "url": "https://www.nexusmods.com/fallout4/users/974272"
+        },
+        {
+          "name": "xatmos",
+          "url": "https://www.nexusmods.com/fallout4/users/92245"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/21527",
+      "nexus_mod_id": 21527,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "AA Subways of the Commonwealth.esp",
+          "name": "Recluse"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Sunlight Alignment Tweaks",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/49613",
+      "nexus_mod_id": 49613,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Survival Options (Faust Edit)",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Jekod"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/14650",
+      "nexus_mod_id": 14650,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "SurvivalOptions.esp",
+          "name": "Jekod"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Tactical Tablet",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Pimp Crew"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/55346",
+      "nexus_mod_id": 55346,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "TacticalTablet.esp",
+          "name": "Pimp Crew"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Terrain Undersides",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Sheson"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/50837",
+      "nexus_mod_id": 50837,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "TerrainUndersides.esp",
+          "name": "Sheson"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Third Person Aim Down Sights",
+      "profile_state": "Enabled",
+      "authors": [
+        "TheBeat69"
+      ],
+      "included_header_credits": [
+        "TheBeat69/BestPJ"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/26585",
+      "nexus_mod_id": 26585,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/26585?tab=description"
+        },
+        {
+          "type": "included plugin header",
+          "file": "ThirdPersonADS.esp",
+          "name": "TheBeat69/BestPJ"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "TrueGrass",
+      "profile_state": "Enabled",
+      "authors": [
+        "L00"
+      ],
+      "included_header_credits": [
+        "L00"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/23469",
+      "nexus_mod_id": 23469,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/23469?BH=2"
+        },
+        {
+          "type": "included plugin header",
+          "file": "TrueGrass.esp",
+          "name": "L00"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "TRZ Zombies",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/5548",
+      "nexus_mod_id": 5548,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Tweaked interior color an light",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "MandragoraSprouts"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/33774",
+      "nexus_mod_id": 33774,
+      "provenance": [
+        {
+          "type": "included sibling plugin metadata for the same Nexus mod",
+          "nexus_id": 33774
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Ultimate Hacking 4.2",
+      "profile_state": "Enabled",
+      "authors": [
+        "alegendv1"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "phphones",
+          "url": "https://www.nexusmods.com/fallout4/users/14300719"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/57287",
+      "nexus_mod_id": 57287,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/57287"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Ultimate Lockpicking",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/56260",
+      "nexus_mod_id": 56260,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Ultimate Window Overhaul",
+      "profile_state": "Enabled",
+      "authors": [
+        "UFRI"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "SLXJ",
+          "url": "https://www.nexusmods.com/fallout4/users/2325998"
+        },
+        {
+          "name": "Masterlix1982",
+          "url": "https://www.nexusmods.com/fallout4/users/46870918"
+        },
+        {
+          "name": "Langley",
+          "url": "https://www.nexusmods.com/fallout4/users/5568390"
+        },
+        {
+          "name": "FlaconOil",
+          "url": "https://www.nexusmods.com/fallout4/users/28584830"
+        },
+        {
+          "name": "Ablaze666",
+          "url": "https://www.nexusmods.com/fallout4/users/4312368"
+        },
+        {
+          "name": "luxor8071",
+          "url": "https://www.nexusmods.com/fallout4/users/50525966"
+        },
+        {
+          "name": "christoph392008",
+          "url": "https://www.nexusmods.com/fallout4/users/7494883"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/43458",
+      "nexus_mod_id": 43458,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/43458?show_file=384905&tab=files"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Ultra Interior Lighting",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Greg (Gargorias) Manthey"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/22101",
+      "nexus_mod_id": 22101,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "UltraInteriorLighting.esp",
+          "name": "Greg (Gargorias) Manthey"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Unbogus Health Scaling (Perdition Faust Edit)",
+      "profile_state": "Enabled",
+      "authors": [
+        "Ethical Lune"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "Faust (Perdition Sector integration and local edits)",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/24313",
+      "nexus_mod_id": 24313,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/24313?BH=2"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Underwater Glass Fix",
+      "profile_state": "Enabled",
+      "authors": [
+        "Cv"
+      ],
+      "included_header_credits": [
+        "blunce"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/58671",
+      "nexus_mod_id": 58671,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/58671?category=archived&tab=files"
+        },
+        {
+          "type": "included plugin header",
+          "file": "UnderwaterGlassFix.esp",
+          "name": "blunce"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Uneducated Shooter - Leaning",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "Fudgyduff",
+          "url": "https://www.nexusmods.com/fallout4/users/5687342"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/56789",
+      "nexus_mod_id": 56789,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Unlimited Survival Mode - F4SE",
+      "profile_state": "Enabled",
+      "authors": [
+        "Kassent"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/26163",
+      "nexus_mod_id": 26163,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/26163?BH=1"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Unofficial Fallout 4 Patch",
+      "profile_state": "Enabled",
+      "authors": [
+        "The Unofficial Patch Project Team"
+      ],
+      "included_header_credits": [
+        "Unofficial Patch Project Team"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/4598",
+      "nexus_mod_id": 4598,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/4598?BH=3&tab=files"
+        },
+        {
+          "type": "included plugin header",
+          "file": "Unofficial Fallout 4 Patch.esp",
+          "name": "Unofficial Patch Project Team"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Untacticool Sprint",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "",
+      "nexus_mod_id": null,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Valentine Jaw Sync",
+      "profile_state": "Enabled",
+      "authors": [
+        "radbeetle"
+      ],
+      "included_header_credits": [
+        "radbeetle"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/42985",
+      "nexus_mod_id": 42985,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/42985?tab=description"
+        },
+        {
+          "type": "included plugin header",
+          "file": "RBValentineJawSync.esp",
+          "name": "radbeetle"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Vault 81 - GOAT Sequence Patch",
+      "profile_state": "Enabled",
+      "authors": [
+        "CreatyChameleon"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/44683",
+      "nexus_mod_id": 44683,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/44683?tab=description"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Vault-Tec Lights Mesh Fix",
+      "profile_state": "Enabled",
+      "authors": [
+        "Anime_Otaku102"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "Petemichaelbabicki",
+          "url": "https://www.nexusmods.com/fallout4/users/6406513"
+        },
+        {
+          "name": "fadingsignal",
+          "url": "https://www.nexusmods.com/fallout4/users/2546964/?"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/17083",
+      "nexus_mod_id": 17083,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/17083?source_placement=requirements"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Very Zen Dark Caves 2k",
+      "profile_state": "Enabled",
+      "authors": [
+        "Zen"
+      ],
+      "included_header_credits": [
+        "Freso"
+      ],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/67844",
+      "nexus_mod_id": 67844,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/67844?tab=files"
+        },
+        {
+          "type": "included plugin header",
+          "file": "VeryZen_DarkCaves2k.esp",
+          "name": "Freso"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Volcanic Landscape",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "Spiffyskytrooper",
+          "url": "https://www.nexusmods.com/fallout4/users/13490405"
+        },
+        {
+          "name": "Antony2002",
+          "url": "https://www.nexusmods.com/fallout4/users/39300860"
+        },
+        {
+          "name": "Carnagefiend",
+          "url": "https://www.nexusmods.com/fallout4/users/145723"
+        },
+        {
+          "name": "Silverfox600",
+          "url": "https://www.nexusmods.com/users/4911415"
+        },
+        {
+          "name": "T4gtr34um3r",
+          "url": "https://www.nexusmods.com/users/8933251"
+        },
+        {
+          "name": "Vurt",
+          "url": "https://www.nexusmods.com/users/41808"
+        },
+        {
+          "name": "Pfuscher",
+          "url": "https://www.nexusmods.com/users/212132"
+        },
+        {
+          "name": "Doodlezoid",
+          "url": "https://www.nexusmods.com/fallout4/users/28038035"
+        },
+        {
+          "name": "Velanimus",
+          "url": "https://www.nexusmods.com/users/48598258"
+        },
+        {
+          "name": "Hein84",
+          "url": "https://www.nexusmods.com/fallout4/users/3212020"
+        },
+        {
+          "name": "L00ping",
+          "url": "https://www.nexusmods.com/fallout4/users/918859"
+        },
+        {
+          "name": "Winedave",
+          "url": "https://www.nexusmods.com/skyrimspecialedition/users/52194591"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/64078",
+      "nexus_mod_id": 64078,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    },
+    {
+      "mod": "Wasteland Illumination",
+      "profile_state": "Enabled",
+      "authors": [
+        "Thaylar"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [
+        {
+          "name": "ACAB1312",
+          "url": "https://www.nexusmods.com/users/18409759"
+        },
+        {
+          "name": "lasthero92",
+          "url": "https://www.nexusmods.com/fallout4/users/2216959"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/35498",
+      "nexus_mod_id": 35498,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/35498?file_id=208279&nmm=1"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Weapon Debris Crash Fix",
+      "profile_state": "Enabled",
+      "authors": [
+        "Antonix35"
+      ],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/48078",
+      "nexus_mod_id": 48078,
+      "provenance": [
+        {
+          "type": "original author page",
+          "url": "https://www.nexusmods.com/fallout4/mods/48078?_%21=&tab=posts"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "Wearable Backpacks and Pouches",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [
+        "Stndmunki"
+      ],
+      "linked_contributors": [
+        {
+          "name": "commodore777",
+          "url": "https://www.nexusmods.com/fallout4/users/2094013"
+        },
+        {
+          "name": "d4n13lus",
+          "url": "https://www.nexusmods.com/fallout4/users/6550021"
+        }
+      ],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/3258",
+      "nexus_mod_id": 3258,
+      "provenance": [
+        {
+          "type": "included plugin header",
+          "file": "AnS Wearable Backpacks and Pouches - Ballistic Weave.esp",
+          "name": "Stndmunki"
+        },
+        {
+          "type": "included plugin header",
+          "file": "AnS Wearable Backpacks and Pouches.esp",
+          "name": "Stndmunki"
+        }
+      ],
+      "attribution_status": "Identified"
+    },
+    {
+      "mod": "WTTO MCM Patch",
+      "profile_state": "Enabled",
+      "authors": [],
+      "included_header_credits": [],
+      "linked_contributors": [],
+      "perdition_integration": "",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/41899",
+      "nexus_mod_id": 41899,
+      "provenance": [],
+      "attribution_status": "Original author not yet verified"
+    }
+  ],
+  "tools_and_platform": [
+    {
+      "mod": "Fallout 4 and Creation Kit",
+      "authors": [
+        "Bethesda Game Studios"
+      ],
+      "url": "https://fallout.bethesda.net/"
+    },
+    {
+      "mod": "Mod Organizer 2",
+      "authors": [
+        "Tannin",
+        "LePresidente",
+        "Mod Organizer 2 development team and contributors"
+      ],
+      "url": "https://github.com/ModOrganizer2/modorganizer"
+    },
+    {
+      "mod": "7-Zip",
+      "authors": [
+        "Igor Pavlov and contributors"
+      ],
+      "url": "https://www.7-zip.org/"
+    },
+    {
+      "mod": "DepotDownloader",
+      "authors": [
+        "SteamRE contributors"
+      ],
+      "url": "https://github.com/SteamRE/DepotDownloader"
+    },
+    {
+      "mod": "xEdit / FO4Edit",
+      "authors": [
+        "ElminsterAU and the xEdit team"
+      ],
+      "url": "https://github.com/TES5Edit/TES5Edit"
+    }
+  ],
+  "notes": [
+    "Thank you to the original creators, contributors, maintainers and patch authors whose work makes Perdition Sector possible.",
+    "Original mod-page creator credits, included plugin-header credits and local Perdition edits are identified separately. Inherited plugin headers may retain an upstream author.",
+    "Source links come from the installed Mod Organizer metadata. A few local variants or renamed folders may retain an upstream page; unresolved attribution is labeled explicitly.",
+    "Linked contributors are credited as linked by the original mod description; they are not automatically treated as the primary author.",
+    "Optional or disabled modlist entries are included and labeled. Original works remain the work of their respective creators."
+  ]
+}

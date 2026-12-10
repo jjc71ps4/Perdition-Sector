@@ -1,0 +1,2818 @@
+PERDITION SECTOR - CREDITS
+
+Installer 0.2.6-beta.1
+
+
+
+Faust - Perdition Sector concept, gameplay, campaign, integration and custom changes
+
+Jug / Jugulator - project collaboration and local mod revisions
+
+
+
+Thank you to the original creators, contributors, maintainers and patch authors whose work makes Perdition Sector possible.
+
+Original mod-page creator credits, included plugin-header credits and local Perdition edits are identified separately. Inherited plugin headers may retain an upstream author.
+
+Source links come from the installed Mod Organizer metadata. A few local variants or renamed folders may retain an upstream page; unresolved attribution is labeled explicitly.
+
+Linked contributors are credited as linked by the original mod description; they are not automatically treated as the primary author.
+
+Optional or disabled modlist entries are included and labeled. Original works remain the work of their respective creators.
+
+
+
+TOOLS AND PLATFORM
+
+
+
+Fallout 4 and Creation Kit
+
+  Credits: Bethesda Game Studios
+
+  https://fallout.bethesda.net/
+
+
+
+Mod Organizer 2
+
+  Credits: Tannin, LePresidente, Mod Organizer 2 development team and contributors
+
+  https://github.com/ModOrganizer2/modorganizer
+
+
+
+7-Zip
+
+  Credits: Igor Pavlov and contributors
+
+  https://www.7-zip.org/
+
+
+
+DepotDownloader
+
+  Credits: SteamRE contributors
+
+  https://github.com/SteamRE/DepotDownloader
+
+
+
+xEdit / FO4Edit
+
+  Credits: ElminsterAU and the xEdit team
+
+  https://github.com/TES5Edit/TES5Edit
+
+
+
+MODLIST CREDITS - 255 ENTRIES
+
+
+
+1. 1.2 Master Hotfix - Female Zombies [Enabled]
+
+  Included plugin-header credits: Arroganz82
+
+  Source: https://www.nexusmods.com/fallout4/mods/59293
+
+
+
+2. 4estGimp - Subways of the Commonwealth Precombines Fix .92 [Enabled]
+
+  Original creator credit: 4estGimp
+
+  Included plugin-header credits: Recluse
+
+  Source: https://www.nexusmods.com/fallout4/mods/67619
+
+  Contributor linked by original description: DaltonTheWarlock - https://www.nexusmods.com/users/2735326?tab=user+files
+
+
+
+3. [FO4] MW2022 Outfit Pack [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+4. [KB-47] DC Police Faust Edit [Enabled]
+
+  Faust (Perdition Sector integration and local edits)
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/52213
+
+  Contributor linked by original description: MetalmonsterFNV's - https://www.nexusmods.com/fallout4/users/7625395
+
+  Contributor linked by original description: Radbeetle's - https://www.nexusmods.com/fallout4/users/52817151
+
+  Contributor linked by original description: LBraden's - https://www.nexusmods.com/fallout4/users/2302439
+
+  Contributor linked by original description: Cthulhuandme's - https://www.nexusmods.com/fallout4/users/8687351
+
+  Contributor linked by original description: ThoraldGM's - https://www.nexusmods.com/fallout4/users/25268249
+
+
+
+5. [KB-47] SYNTHS 1.4 [Enabled]
+
+  Included plugin-header credits: wapeddell
+
+
+
+6. [KB-47]-INSTITUTE 1.3 [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+7. [KB-47]-ModernVehicles-V1.4 [Enabled]
+
+  Included plugin-header credits: Ma-1025
+
+
+
+8. [KB-47]Cait [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+9. [KB-47]GUNNERS Faust Edit [Enabled]
+
+  Faust (Perdition Sector integration and local edits)
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+10. Active Effects on HUD [Enabled]
+
+  Included plugin-header credits: Wolfmark
+
+  Source: https://www.nexusmods.com/fallout4/mods/32735
+
+
+
+11. Address Library for F4SE Plugins [Enabled]
+
+  Original creator credit: Ryan
+
+  Source: https://www.nexusmods.com/fallout4/mods/47327
+
+
+
+12. Aggressive synth voice overhaul [Enabled]
+
+  Original creator credit: Ubercharge
+
+  Source: https://www.nexusmods.com/fallout4/mods/2105
+
+
+
+13. AK74 Sound Replacer [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+14. AK74M - Assault Rifle [Enabled]
+
+  Original creator credit: FX0x01 - Ha_ru - Navaro - Vadim Spiridonov
+
+  Source: https://www.nexusmods.com/fallout4/mods/21466
+
+
+
+15. AKM Complex [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/46179
+
+  Contributor linked by original description: i_code_i - https://www.nexusmods.com/fallout4/users/46667028
+
+  Contributor linked by original description: Millenia - https://www.nexusmods.com/users/431125
+
+  Contributor linked by original description: Team AsxasT - https://www.nexusmods.com/fallout4/users/478884
+
+  Contributor linked by original description: Ajhakra - https://www.nexusmods.com/users/4374995
+
+  Contributor linked by original description: Exotic - https://www.nexusmods.com/fallout4/users/33082690
+
+  Contributor linked by original description: Zachtan - https://www.nexusmods.com/fallout4/users/23798399
+
+  Contributor linked by original description: Triangulum - https://www.nexusmods.com/users/70488648
+
+  Contributor linked by original description: Heroic Pie - https://www.nexusmods.com/fallout4/users/2990191
+
+
+
+16. AKM Sound Replacer [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+17. Alex's Male First Person Camera Height Fix [Enabled]
+
+  Original creator credit: Alex me lol
+
+  Source: https://www.nexusmods.com/fallout4/mods/27582
+
+
+
+18. Armor and Weapon Keywords Community Resource (AWKCR) [Enabled]
+
+  Original creator credit: Gambit77 - Thirdstorm - Valdacil
+
+  Included plugin-header credits: Gambit77 - Thirdstorm - Valdacil; ANDREWCX
+
+  Source: https://www.nexusmods.com/fallout4/mods/6091
+
+  Contributor linked by original description: Gambit77 - https://www.nexusmods.com/fallout4/users/2695294
+
+  Contributor linked by original description: Valdacil - https://www.nexusmods.com/fallout4/users/23176
+
+  Contributor linked by original description: Thirdstorm - https://www.nexusmods.com/fallout4/users/30287520
+
+  Contributor linked by original description: AndrewCX - https://www.nexusmods.com/fallout4/users/37855955
+
+  Contributor linked by original description: Aldebaran90 - https://www.nexusmods.com/fallout4/users/9388143
+
+  Contributor linked by original description: Stndmunki - https://www.nexusmods.com/fallout4/users/2117112
+
+  Contributor linked by original description: FadingSignal - https://www.nexusmods.com/fallout4/users/2546964
+
+  Contributor linked by original description: KKtheBeast - https://www.nexusmods.com/fallout4/users/6194747
+
+  Contributor linked by original description: BenEphla - https://www.nexusmods.com/fallout4/users/3626807
+
+  Contributor linked by original description: KingTobbe - https://www.nexusmods.com/fallout4/users/15964729
+
+  Contributor linked by original description: Wanamingo - https://www.nexusmods.com/fallout4/users/4791731
+
+  Contributor linked by original description: LoneRaptor - https://www.nexusmods.com/fallout4/users/35654095
+
+  Contributor linked by original description: Leldorado - https://www.nexusmods.com/fallout4/users/45460092
+
+  Contributor linked by original description: Chucksteel - https://www.nexusmods.com/fallout4/users/981385
+
+  Contributor linked by original description: DrDanzel - https://www.nexusmods.com/fallout4/users/935126
+
+
+
+19. Armorsmith Extended [Enabled]
+
+  Included plugin-header credits: Gambit77
+
+  Source: https://www.nexusmods.com/fallout4/mods/2228
+
+  Contributor linked by original description: wax2k - https://www.nexusmods.com/fallout4/users/1362252
+
+  Contributor linked by original description: aarlandsun - https://www.nexusmods.com/fallout4/users/1570471
+
+  Contributor linked by original description: agentbrea - https://www.nexusmods.com/fallout4/users/2591679
+
+  Contributor linked by original description: aothfezim - https://www.nexusmods.com/fallout4/users/6777035
+
+  Contributor linked by original description: Azrative - https://www.nexusmods.com/fallout4/users/3126157
+
+  Contributor linked by original description: BMXNinja - https://www.nexusmods.com/fallout4/users/2581480
+
+  Contributor linked by original description: DanteMcGee - https://www.nexusmods.com/fallout4/users/2318622
+
+  Contributor linked by original description: dheidland - https://www.nexusmods.com/fallout4/users/1422388
+
+  Contributor linked by original description: wildgravity - https://www.nexusmods.com/fallout4/users/4002544
+
+  Contributor linked by original description: StuykGaming - https://www.nexusmods.com/fallout4/users/28106730
+
+  Contributor linked by original description: frogs345 - https://www.nexusmods.com/fallout4/users/546441
+
+  Contributor linked by original description: nhimkoko - https://www.nexusmods.com/fallout4/users/29062980
+
+  Contributor linked by original description: SomberX - https://www.nexusmods.com/fallout4/users/2331608
+
+  Contributor linked by original description: cat_woman1989 - https://www.nexusmods.com/fallout4/users/161392
+
+  Contributor linked by original description: Genaeve - https://www.nexusmods.com/fallout4/users/2621799
+
+  Contributor linked by original description: Elianora - https://www.nexusmods.com/fallout4/users/3231858
+
+  Contributor linked by original description: Jigodie - https://www.nexusmods.com/fallout4/users/2433345
+
+  Contributor linked by original description: Ousnius - https://www.nexusmods.com/fallout4/users/4291759
+
+  Contributor linked by original description: zalteredbeastz - https://www.nexusmods.com/fallout4/users/27050889
+
+  Contributor linked by original description: InsanitySorrow - https://www.nexusmods.com/skyrim/users/258945
+
+  Contributor linked by original description: Nonow - https://www.nexusmods.com/fallout4/users/5665956
+
+  Contributor linked by original description: Rakul - https://www.nexusmods.com/fallout4/users/17784485
+
+  Contributor linked by original description: Jerros - https://www.nexusmods.com/fallout4/users/103363
+
+  Contributor linked by original description: Crimsomrider - https://www.nexusmods.com/fallout4/users/4094222
+
+  Contributor linked by original description: Calyps - https://www.nexusmods.com/fallout4/users/1006539
+
+  Contributor linked by original description: nsk13 - https://www.nexusmods.com/fallout4/users/3373573
+
+  Contributor linked by original description: Nivea - https://www.nexusmods.com/fallout4/users/55918
+
+  Contributor linked by original description: Eferas - https://www.nexusmods.com/fallout4/users/2396222
+
+  Contributor linked by original description: Hothtrooper44 - https://www.nexusmods.com/fallout4/users/3656551
+
+  Contributor linked by original description: guffeh - https://www.nexusmods.com/fallout4/users/166714
+
+  Contributor linked by original description: LOrdOfWar - https://www.nexusmods.com/fallout4/users/3100441
+
+  Contributor linked by original description: jet4571 - https://www.nexusmods.com/fallout4/users/2811323
+
+  Contributor linked by original description: TotalMeltdown - https://www.nexusmods.com/fallout4/users/2588518
+
+  Contributor linked by original description: Aldebaran90 - https://www.nexusmods.com/fallout4/users/9388143
+
+  Contributor linked by original description: Voivre - https://www.nexusmods.com/fallout4/users/1639043
+
+  Contributor linked by original description: Ellise - https://www.nexusmods.com/fallout4/users/2774739
+
+  Contributor linked by original description: hifoo - https://www.nexusmods.com/fallout4/users/910393
+
+  Contributor linked by original description: ilordg - https://www.nexusmods.com/fallout4/users/7155659
+
+  Contributor linked by original description: Jordan1q2 - https://www.nexusmods.com/fallout4/users/5461280
+
+  Contributor linked by original description: Lagrie - https://www.nexusmods.com/fallout4/users/2230673
+
+  Contributor linked by original description: vasstek - https://www.nexusmods.com/fallout4/users/29066755
+
+  Contributor linked by original description: unoctium - https://www.nexusmods.com/fallout4/users/4108480
+
+  Contributor linked by original description: siraxx - https://www.nexusmods.com/fallout4/users/401675
+
+  Contributor linked by original description: MadMAX713 - https://www.nexusmods.com/fallout4/users/3944292
+
+  Contributor linked by original description: Crishark - https://www.nexusmods.com/fallout4/users/6966047
+
+  Contributor linked by original description: imAarwyn - https://www.nexusmods.com/fallout4/users/9734839
+
+  Contributor linked by original description: okido - https://www.nexusmods.com/fallout4/users/1277217
+
+  Contributor linked by original description: Endormoon - https://www.nexusmods.com/fallout4/users/28835115
+
+  Contributor linked by original description: andysan84 - https://www.nexusmods.com/fallout4/users/1912715
+
+  Contributor linked by original description: Cedaie - https://www.nexusmods.com/fallout4/users/66389
+
+  Contributor linked by original description: RustyXXL - https://www.nexusmods.com/fallout4/users/2870754
+
+  Contributor linked by original description: brokefoot - https://www.nexusmods.com/fallout4/users/3575696
+
+  Contributor linked by original description: Echoes56560 - https://www.nexusmods.com/fallout4/users/29413390
+
+  Contributor linked by original description: MaaroTakai - https://www.nexusmods.com/fallout4/users/12068753
+
+  Contributor linked by original description: cloud911 - https://www.nexusmods.com/fallout4/users/1080086
+
+  Contributor linked by original description: SkyCrap - https://www.nexusmods.com/fallout4/users/10034870
+
+
+
+20. Atom Cats Drag Race Start Fix [Enabled]
+
+  Original creator credit: Ablaze666
+
+  Included plugin-header credits: Ablaze666
+
+  Source: https://www.nexusmods.com/fallout4/mods/60137
+
+
+
+21. Baka ScrapHeap - Script Memory Limit Expander [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/46340
+
+
+
+22. Beretta [Enabled]
+
+  Included plugin-header credits: fadingsignal
+
+  Source: https://www.nexusmods.com/fallout4/mods/34589
+
+
+
+23. Better Console - F4SE [Enabled]
+
+  Original creator credit: Kassent
+
+  Source: https://www.nexusmods.com/fallout4/mods/26582
+
+  Contributor linked by original description: expired6978 - https://www.nexusmods.com/fallout4/users/2950481
+
+
+
+24. Biohazard Suit Redux - The Forged [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/64424
+
+
+
+25. Biohazard Suit Redux Non Replacer [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/40686
+
+
+
+26. Blood Mist Overhaul [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/44397
+
+
+
+27. Boston FPS Fix - aka BostonDT PreVis-PreCombine [Enabled]
+
+  Original creator credit: BetaVirus
+
+  Included plugin-header credits: BetaVirus
+
+  Source: https://www.nexusmods.com/fallout4/mods/26286
+
+  Contributor linked by original description: tekmage - https://www.nexusmods.com/fallout4/users/758938
+
+
+
+28. Boston FPS Fix - PRP Edition 034 [Enabled]
+
+  Included plugin-header credits: BetaVirus, BenRierimanu
+
+  Source: https://www.nexusmods.com/fallout4/mods/59021
+
+
+
+29. Brutal Death [Enabled]
+
+  Original creator credit: AnotherOne aka RetroPaladin
+
+  Source: https://www.nexusmods.com/fallout4/mods/71356
+
+  Contributor linked by original description: AnotherOne Mods - https://www.nexusmods.com/users/63765346?tab=user+files
+
+
+
+30. Buffout 4 [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/47359
+
+
+
+31. Bullet Counted Reload System (BCR) [Enabled]
+
+  Original creator credit: shavkacagarikia
+
+  Source: https://www.nexusmods.com/fallout4/mods/41178
+
+
+
+32. Bullet Impact Overhaul 2.1 [Enabled]
+
+  Original creator credit: giammotto
+
+  Source: https://www.nexusmods.com/fallout4/mods/64891
+
+
+
+33. Bullet in the Chamber [Enabled]
+
+  Included plugin-header credits: GELUXRUM and eclix
+
+  Source: https://www.nexusmods.com/fallout4/mods/65834
+
+  Contributor linked by original description: eclix - https://www.nexusmods.com/fallout4/users/15474984
+
+  Contributor linked by original description: ghostfc3s - https://www.nexusmods.com/fallout4/users/1186272
+
+
+
+34. Canary Save File Monitor [Enabled]
+
+  Included plugin-header credits: kinggath
+
+  Source: https://www.nexusmods.com/fallout4/mods/44949
+
+
+
+35. Cars Don't Explode [Enabled]
+
+  Original creator credit: SirFluffy23
+
+  Source: https://www.nexusmods.com/fallout4/mods/67022
+
+
+
+36. CCCleaner [Enabled]
+
+  Original creator credit: Neanka
+
+  Source: https://www.nexusmods.com/fallout4/mods/26592
+
+
+
+37. Chameleon Effect Adjustments [Enabled]
+
+  Original creator credit: trench8891
+
+  Source: https://www.nexusmods.com/fallout4/mods/49077
+
+  Contributor linked by original description: peterjanb - https://www.nexusmods.com/fallout4/users/2807497
+
+  Contributor linked by original description: tacitus59 - https://www.nexusmods.com/fallout4/users/91889
+
+  Contributor linked by original description: freakeunt - https://www.nexusmods.com/fallout4/users/8665741
+
+
+
+38. Cheat Terminal [Optional / disabled]
+
+  Original creator credit: NexusAU and gir489
+
+  Included plugin-header credits: gir489
+
+  Source: https://www.nexusmods.com/fallout4/mods/13285
+
+
+
+39. Cleaned Masters [Enabled]
+
+  Original creator credit: Bethesda Game Studios
+
+  Included plugin-header credits: mlipari
+
+
+
+40. CocaMachine [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/75313
+
+
+
+41. CoD MW2 - Shadow Company Raiders [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/63893
+
+
+
+42. Combined Combat XP (F4SE) [Enabled]
+
+  Original creator credit: lStewieAl - jellytajm
+
+  Source: https://www.nexusmods.com/fallout4/mods/56650
+
+
+
+43. Conduit Connection Fix [Enabled]
+
+  Original creator credit: TWFH1
+
+  Source: https://www.nexusmods.com/fallout4/mods/9342
+
+
+
+44. Console Commands Extender [Enabled]
+
+  Original creator credit: Ryan
+
+  Source: https://www.nexusmods.com/fallout4/mods/47328
+
+
+
+45. Crafting Highlight Fix [Enabled]
+
+  Original creator credit: registrator2000
+
+  Source: https://www.nexusmods.com/fallout4/mods/27479
+
+
+
+46. Cryolator Cryo-Cell Fix [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/15985
+
+
+
+47. Darker Ambience Plugin [Enabled]
+
+  Included plugin-header credits: Greg (Gargorias) Manthey
+
+  Source: https://www.nexusmods.com/fallout4/mods/22101
+
+
+
+48. Deirdre Bugfix [Enabled]
+
+  Original creator credit: LucidLady - robotized
+
+  Source: https://www.nexusmods.com/fallout4/mods/49271
+
+
+
+49. Don't Lose Your Head [Enabled]
+
+  Original creator credit: PedroBears
+
+  Source: https://www.nexusmods.com/fallout4/mods/14017
+
+
+
+50. Empty Sandbox - Cait companion (Faust Edit) [Enabled]
+
+  Faust (Perdition Sector integration and local edits)
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/51031
+
+
+
+51. Equipment and Crafting Overhaul (ECO) 3.5.3 [Enabled]
+
+  Included plugin-header credits: Dank Rafft
+
+  Source: https://www.nexusmods.com/fallout4/mods/55503
+
+  Contributor linked by original description: CHECK OUT MY OTHER MODS - https://www.nexusmods.com/fallout4/users/2547580?tab=user+files&sort_by=two_weeks_ratings
+
+  Contributor linked by original description: SUPPORT ME IN CREATING MODS - https://www.nexusmods.com/fallout4/users/2547580?tab=about+me
+
+
+
+52. ESP fix [Enabled]
+
+  Included plugin-header credits: Blyatman
+
+  Source: https://www.nexusmods.com/fallout4/mods/56031
+
+  Contributor linked by original description: Kinzbern - https://www.nexusmods.com/fallout4/users/7181266
+
+  Contributor linked by original description: jmanumber1 - https://www.nexusmods.com/fallout4/users/3929345
+
+  Contributor linked by original description: OhDeerSKR - https://www.nexusmods.com/fallout4/users/2255593
+
+  Contributor linked by original description: Wanaming0 - https://www.nexusmods.com/users/4791731
+
+  Contributor linked by original description: Jray86 - https://www.nexusmods.com/fallout4/users/56171692
+
+  Contributor linked by original description: LittleLight - https://www.nexusmods.com/users/33082690?tab=about+me
+
+
+
+53. Extended Dialogue Interface [Enabled]
+
+  Original creator credit: reg2k and Neanka
+
+  Included plugin-header credits: The XDI Team
+
+  Source: https://www.nexusmods.com/fallout4/mods/27216
+
+  Contributor linked by original description: registrator2000 - https://www.nexusmods.com/fallout4/users/17152929/
+
+  Contributor linked by original description: Neanka - https://www.nexusmods.com/fallout4/users/6719842/
+
+
+
+54. F4SE [Enabled]
+
+  Original creator credit: Ian Patterson (ianpatt); Stephen Abel (behippo); Brendan Borthwick (plb); F4SE contributors
+
+  Source: https://f4se.silverlock.org/
+
+
+
+55. FallEvil - Mega Zombie Pack [Enabled]
+
+  Included plugin-header credits: Arroganz82; Arroganz82 - vivec7 - ESKARN
+
+  Source: https://www.nexusmods.com/fallout4/mods/59293
+
+
+
+56. FallEvil - Paleheads [Enabled]
+
+  Included plugin-header credits: Arroganz
+
+  Source: https://www.nexusmods.com/fallout4/mods/55426
+
+  Contributor linked by original description: Ethnet - https://www.nexusmods.com/users/24978669?tab=about+me
+
+
+
+57. Fallout Priority - f4se plugin [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/52515
+
+
+
+58. FallUI [Enabled]
+
+  Included plugin-header credits: Freso
+
+  Source: https://www.nexusmods.com/fallout4/mods/48758
+
+
+
+59. FallUI - Confirm Boxes [Enabled]
+
+  Original creator credit: m8r98a4f2
+
+  Source: https://www.nexusmods.com/fallout4/mods/48958
+
+
+
+60. FallUI - HUD [Enabled]
+
+  Original creator credit: m8r98a4f2
+
+  Source: https://www.nexusmods.com/fallout4/mods/51813
+
+
+
+61. FallUI - Icon Library [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/60579
+
+
+
+62. FallUI - Map [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/49920
+
+  Contributor linked by original description: MasterLix - https://www.nexusmods.com/fallout4/users/46870918
+
+
+
+63. FallUI - Sleep and Wait [Enabled]
+
+  Original creator credit: m8r98a4f2
+
+  Source: https://www.nexusmods.com/fallout4/mods/49070
+
+
+
+64. FallUI - Workbench [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/49300
+
+
+
+65. Far Harbor - Cliffs Edge Hotel Wall Rest Ring Lower Fixed [Enabled]
+
+  Original creator credit: MrTroubleMaker
+
+  Included plugin-header credits: MrTroubleMaker
+
+  Source: https://www.nexusmods.com/fallout4/mods/40230
+
+
+
+66. Faster Workbench Exit [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/70013
+
+  Contributor linked by original description: CrySpearxvi - https://www.nexusmods.com/fallout4/users/25110739
+
+  Contributor linked by original description: Elaarie - https://www.nexusmods.com/fallout4/users/174374001?tab=user+files
+
+
+
+67. Faust MK18 R3 [Enabled]
+
+  Faust (Perdition Sector integration and local edits)
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+68. Faust Weapon Replacer - Gamma Guns to AKM Complex [Enabled]
+
+  Faust (Perdition Sector integration and local edits)
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/76399
+
+
+
+69. Fens Parkview Apartment Wall Fixed [Enabled]
+
+  Original creator credit: MrTroubleMaker
+
+  Included plugin-header credits: MrTroubleMaker
+
+  Source: https://www.nexusmods.com/fallout4/mods/40553
+
+
+
+70. FIS - The NEW FallUI Item Sorter [Enabled]
+
+  Original creator credit: m8r98a4f2
+
+  Source: https://www.nexusmods.com/fallout4/mods/60580
+
+
+
+71. Fixed flickering puddles [Enabled]
+
+  Included plugin-header credits: Ablaze666
+
+  Source: https://www.nexusmods.com/fallout4/mods/46787
+
+  Contributor linked by original description: twizzOr - https://www.nexusmods.com/fallout4/users/7494883
+
+  Contributor linked by original description: Lystraeus - https://www.nexusmods.com/fallout4/users/29323060
+
+  Contributor linked by original description: ossumpossum - https://www.nexusmods.com/fallout4/users/42172895
+
+
+
+72. Flicker Fixer ESL v5.8 [Enabled]
+
+  Original creator credit: Glass
+
+  Included plugin-header credits: Glass
+
+  Source: https://www.nexusmods.com/fallout4/mods/35720
+
+
+
+73. Flickering Roof Mesh Fix [Enabled]
+
+  Original creator credit: neeher
+
+  Source: https://www.nexusmods.com/fallout4/mods/40861
+
+
+
+74. FN SCAR-H [Enabled]
+
+  Included plugin-header credits: Subleader
+
+  Source: https://www.nexusmods.com/fallout4/mods/56675
+
+  Contributor linked by original description: Novafinch - https://www.nexusmods.com/fallout4/users/38614105
+
+  Contributor linked by original description: Britsy - https://www.nexusmods.com/users/41820270
+
+  Contributor linked by original description: Oh Beer - https://www.nexusmods.com/fallout4/users/2255593
+
+  Contributor linked by original description: Etcapra - https://www.nexusmods.com/users/99629138
+
+  Contributor linked by original description: SpongeBob - https://www.nexusmods.com/fallout4/users/93044778
+
+  Contributor linked by original description: Cyrisus - https://www.nexusmods.com/users/29076435
+
+  Contributor linked by original description: Crucidox - https://www.nexusmods.com/fallout4/users/66089061
+
+  Contributor linked by original description: Drifter - https://www.nexusmods.com/users/56171692
+
+  Contributor linked by original description: LittleLight - https://www.nexusmods.com/fallout4/users/33082690
+
+  Contributor linked by original description: Gordon - https://www.nexusmods.com/users/32430455
+
+  Contributor linked by original description: Arcades - https://www.nexusmods.com/fallout4/users/36310940
+
+  Contributor linked by original description: HeroicPie - https://www.nexusmods.com/Users/2990191
+
+
+
+75. FO4 SUN [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/3154
+
+
+
+76. Fog Mesh [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+77. G19 Sound Replacer [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+78. G36 Complex [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/28443
+
+
+
+79. Game Configuration Menu [Enabled]
+
+  Original creator credit: Zzyxzz
+
+  Source: https://www.nexusmods.com/fallout4/mods/33759
+
+
+
+80. Garden of Eden Papyrus Script Extender 23.8 - Perdition [Enabled]
+
+  Original creator credit: LarannKiar
+
+  Source: https://www.nexusmods.com/fallout4/mods/74160
+
+
+
+81. GCM DLC Automatron [Enabled]
+
+  Original creator credit: Zzyxzz
+
+  Source: https://www.nexusmods.com/fallout4/mods/33759
+
+
+
+82. GCM DLC Far Harbor [Enabled]
+
+  Original creator credit: Zzyxzz
+
+  Source: https://www.nexusmods.com/fallout4/mods/33759
+
+
+
+83. GIAT FAMAS [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/44444
+
+
+
+84. Glock 19x Pistol [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/44404
+
+
+
+85. Gloomy Glass [Enabled]
+
+  Original creator credit: SpringHeelJon
+
+  Source: https://www.nexusmods.com/fallout4/mods/62518
+
+
+
+86. Glowing Glass Fix [Enabled]
+
+  Original creator credit: Kouta554
+
+  Source: https://www.nexusmods.com/fallout4/mods/43059
+
+
+
+87. Grab the Damn Mag [Enabled]
+
+  Original creator credit: Monkatraz
+
+  Source: https://www.nexusmods.com/fallout4/mods/17299
+
+
+
+88. Grasslands-Unhealthy [Enabled]
+
+  Included plugin-header credits: Doodlezoid
+
+  Source: https://www.nexusmods.com/fallout4/mods/11267
+
+
+
+89. Gunner Militia 1.1 [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/67194
+
+  Contributor linked by original description: Triangulum - https://www.nexusmods.com/users/70488648
+
+  Contributor linked by original description: Little Light - https://www.nexusmods.com/users/33082690
+
+  Contributor linked by original description: OhDeerSKR - https://www.nexusmods.com/fallout4/users/2255593
+
+  Contributor linked by original description: TrulyBritsy - https://www.nexusmods.com/fallout4/users/41820270
+
+  Contributor linked by original description: EvTital - https://www.nexusmods.com/fallout4/users/52524006
+
+
+
+90. High FPS Physics Fix [Enabled]
+
+  Original creator credit: Antonix35
+
+  Source: https://www.nexusmods.com/fallout4/mods/44798
+
+  Contributor linked by original description: R3zy - https://www.nexusmods.com/skyrimspecialedition/users/36620665?tab=user+files
+
+  Contributor linked by original description: SlavicPotato - https://www.nexusmods.com/skyrimspecialedition/users/5217635?tab=user+files
+
+
+
+91. HK MP7 [Enabled]
+
+  Included plugin-header credits: HyperX
+
+  Source: https://www.nexusmods.com/fallout4/mods/37330
+
+
+
+92. HK416 & L119A2 v0.15 [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+93. Hold to Sprint FO4 [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/57731
+
+
+
+94. Honey Badger [Enabled]
+
+  Included plugin-header credits: HyperX
+
+
+
+95. Horrorghouls v2.2 Final release [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/37419
+
+
+
+96. HUDFramework [Enabled]
+
+  Original creator credit: registrator2000
+
+  Included plugin-header credits: registrator2000
+
+  Source: https://www.nexusmods.com/fallout4/mods/20309
+
+
+
+97. Hunting Shotgun [Enabled]
+
+  Original creator credit: Painter2099
+
+  Source: https://www.nexusmods.com/fallout4/mods/22516
+
+  Contributor linked by original description: hitman47101 - https://www.nexusmods.com/games/users/3502667/?
+
+  Contributor linked by original description: a_blind_man - https://www.nexusmods.com/fallout4/users/1143118/?
+
+
+
+98. Hunting Shotgun Sound Replacer [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+99. Immersive Animation Framework [Enabled]
+
+  Included plugin-header credits: AnotherOne and Octodecoy
+
+  Source: https://www.nexusmods.com/fallout4/mods/50555
+
+  Contributor linked by original description: octodecoy - https://www.nexusmods.com/fallout4/users/12474761
+
+  Contributor linked by original description: TroyIrving - https://www.nexusmods.com/fallout4/users/1779335
+
+  Contributor linked by original description: AnotherOne Mods - https://www.nexusmods.com/users/63765346?tab=user+files
+
+
+
+100. Immersive Animations Update [Enabled]
+
+  Included plugin-header credits: AnotherOne and Octodecoy
+
+  Source: https://www.nexusmods.com/fallout4/mods/50555
+
+  Contributor linked by original description: octodecoy - https://www.nexusmods.com/fallout4/users/12474761
+
+  Contributor linked by original description: TroyIrving - https://www.nexusmods.com/fallout4/users/1779335
+
+  Contributor linked by original description: AnotherOne Mods - https://www.nexusmods.com/users/63765346?tab=user+files
+
+
+
+101. Immersive Fallout Perdition [Enabled]
+
+  Included plugin-header credits: Zana Daniel
+
+
+
+102. Immersive HUD - iHUD [Enabled]
+
+  Original creator credit: Gopher
+
+  Included plugin-header credits: Gopher
+
+  Source: https://www.nexusmods.com/fallout4/mods/20830
+
+
+
+103. IMVM - Far Harbor (Darker) [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/1215
+
+  Contributor linked by original description: Carda - https://www.nexusmods.com/fallout4/users/2323660/?
+
+  Contributor linked by original description: ZeroByDivide - https://www.nexusmods.com/fallout4/users/11380513/?
+
+
+
+104. IMVR - Nuka World (Darker) [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/1215
+
+  Contributor linked by original description: Carda - https://www.nexusmods.com/fallout4/users/2323660/?
+
+  Contributor linked by original description: ZeroByDivide - https://www.nexusmods.com/fallout4/users/11380513/?
+
+
+
+105. Inspect Weapons [Enabled]
+
+  Included plugin-header credits: Tooun
+
+
+
+106. Intro Tweaks [Enabled]
+
+  Original creator credit: elr0y7
+
+  Included plugin-header credits: elr0y7
+
+  Source: https://www.nexusmods.com/fallout4/mods/66876
+
+  Contributor linked by original description: ikotsu - https://www.nexusmods.com/fallout4/users/3593118
+
+  Contributor linked by original description: gyashaa - https://www.nexusmods.com/fallout4/users/16745094
+
+
+
+107. Legendary Radroach Fix [Enabled]
+
+  Original creator credit: Locnlol
+
+  Included plugin-header credits: LocNLol
+
+  Source: https://www.nexusmods.com/fallout4/mods/56281
+
+
+
+108. Level Cap 2.0 [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/6838
+
+
+
+109. Leveled Item Framework [Enabled]
+
+  Included plugin-header credits: Dank Rafft
+
+  Source: https://www.nexusmods.com/fallout4/mods/63914
+
+  Contributor linked by original description: CHECK OUT MY OTHER MODS - https://www.nexusmods.com/fallout4/users/2547580?tab=user+files&sort_by=two_weeks_ratings
+
+  Contributor linked by original description: SUPPORT ME IN CREATING MODS - https://www.nexusmods.com/fallout4/users/2547580?tab=about+me
+
+
+
+110. Lively's Keyword Resource [Enabled]
+
+  Original creator credit: Lively
+
+  Source: https://www.nexusmods.com/fallout4/mods/51510
+
+  Contributor linked by original description: Whisper - https://www.nexusmods.com/fallout4/users/56190202?tab=user+files
+
+
+
+111. Loading Screen Remover [Enabled]
+
+  Original creator credit: 30b0
+
+  Source: https://www.nexusmods.com/fallout4/mods/69842
+
+  Contributor linked by original description: ElminsterAU - https://www.nexusmods.com/users/167469
+
+
+
+112. M1A Sound Replacer [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+113. M203 [Enabled]
+
+  Included plugin-header credits: Subreeder
+
+  Source: https://www.nexusmods.com/fallout4/mods/54964
+
+  Contributor linked by original description: Nova - https://www.nexusmods.com/fallout4/users/38614105
+
+  Contributor linked by original description: Oh Beer - https://www.nexusmods.com/fallout4/users/2255593
+
+  Contributor linked by original description: Etcapra - https://www.nexusmods.com/users/99629138
+
+  Contributor linked by original description: Crucidox - https://www.nexusmods.com/fallout4/users/66089061
+
+  Contributor linked by original description: Drifter - https://www.nexusmods.com/users/56171692
+
+  Contributor linked by original description: SpongeBob - https://www.nexusmods.com/fallout4/users/93044778
+
+  Contributor linked by original description: LittleLight - https://www.nexusmods.com/fallout4/users/33082690
+
+
+
+114. M249 [Enabled]
+
+  Included plugin-header credits: sayaheca
+
+  Source: https://www.nexusmods.com/fallout4/mods/42628
+
+  Contributor linked by original description: WARDADDY - https://www.nexusmods.com/fallout4/users/38713035
+
+  Contributor linked by original description: NOS96 - https://www.nexusmods.com/users/2310736
+
+
+
+115. MAIM [Enabled]
+
+  Included plugin-header credits: eclix
+
+  Source: https://www.nexusmods.com/fallout4/mods/58964
+
+  Contributor linked by original description: GELUXRUM - https://www.nexusmods.com/fallout4/users/123422098
+
+
+
+116. MAIM 2 Lite 0.1 [Enabled]
+
+  Included plugin-header credits: eclix
+
+  Source: https://www.nexusmods.com/fallout4/mods/58964
+
+  Contributor linked by original description: GELUXRUM - https://www.nexusmods.com/fallout4/users/123422098
+
+
+
+117. MCM Booster [Enabled]
+
+  Original creator credit: m8r98a4f2
+
+  Source: https://www.nexusmods.com/fallout4/mods/56997
+
+
+
+118. MCM Settings Manager [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/56195
+
+
+
+119. McMillan CS5 [Enabled]
+
+  Included plugin-header credits: ajhakra
+
+  Source: https://www.nexusmods.com/fallout4/mods/27739
+
+  Contributor linked by original description: Steampunk755 - https://www.nexusmods.com/fallout4/users/8223712/?
+
+  Contributor linked by original description: blackxteel - https://www.nexusmods.com/fallout4/users/1257660/?
+
+  Contributor linked by original description: NavaroBL - https://www.nexusmods.com/fallout4/users/7140848/?
+
+
+
+120. MCX Sound Replacer (Faust and Jug) [Enabled]
+
+  Faust (Perdition Sector integration and local edits); Jug / Jugulator (local collaboration)
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+121. Merged Fixes [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/23556
+
+  Contributor linked by original description: Remade - https://www.nexusmods.com/fallout4/users/43913757
+
+  Contributor linked by original description: FoxHunter69 - https://www.nexusmods.com/fallout4/users/44783462
+
+  Contributor linked by original description: mikazu - https://www.nexusmods.com/fallout4/users/3979018
+
+  Contributor linked by original description: rayhne - https://www.nexusmods.com/fallout4/users/1443
+
+  Contributor linked by original description: ApoAlaia - https://www.nexusmods.com/fallout4/users/42077750
+
+  Contributor linked by original description: PaleRiderx - https://www.nexusmods.com/fallout4/users/7223620/?
+
+  Contributor linked by original description: undeadrat - https://www.nexusmods.com/fallout4/users/5862457
+
+  Contributor linked by original description: ChutneyBadger - https://www.nexusmods.com/fallout4/users/14302484
+
+  Contributor linked by original description: Spawn1702 - https://www.nexusmods.com/fallout4/users/924865
+
+  Contributor linked by original description: mupp3n - https://www.nexusmods.com/fallout4/users/964755
+
+  Contributor linked by original description: Aryius - https://www.nexusmods.com/fallout4/users/1967614
+
+  Contributor linked by original description: mailleweaver - https://www.nexusmods.com/fallout4/users/829409
+
+  Contributor linked by original description: Kiedra666 - https://www.nexusmods.com/fallout4/users/2420295
+
+  Contributor linked by original description: kippOmen - https://www.nexusmods.com/fallout4/users/40047740
+
+  Contributor linked by original description: Venlafaxin - https://www.nexusmods.com/fallout4/users/4751453
+
+  Contributor linked by original description: Arcanant - https://www.nexusmods.com/fallout4/users/1404767
+
+  Contributor linked by original description: Kal_Choedan - https://www.nexusmods.com/users/94138
+
+  Contributor linked by original description: Ape75 - https://www.nexusmods.com/fallout4/users/27523485
+
+  Contributor linked by original description: titostalokito - https://www.nexusmods.com/fallout4/users/28787385
+
+  Contributor linked by original description: Shevyi - https://www.nexusmods.com/fallout4/users/128416
+
+  Contributor linked by original description: popej - https://www.nexusmods.com/fallout4/users/48160
+
+  Contributor linked by original description: CrimsonKnight98 - https://www.nexusmods.com/users/45025067
+
+  Contributor linked by original description: ImNotDexDex - https://www.nexusmods.com/fallout4/users/20086574
+
+  Contributor linked by original description: DrawVid - https://www.nexusmods.com/fallout4/users/6919002
+
+  Contributor linked by original description: Stejawiko - https://www.nexusmods.com/users/7905251
+
+  Contributor linked by original description: KhatsworthAlt - https://www.nexusmods.com/users/39315475
+
+  Contributor linked by original description: mrb783 - https://www.nexusmods.com/fallout4/users/35426850
+
+  Contributor linked by original description: TGM2018 - https://www.nexusmods.com/fallout4/users/62008071
+
+  Contributor linked by original description: ThatFeelIknowIt - https://www.nexusmods.com/users/5479568
+
+  Contributor linked by original description: Marayoor - https://www.nexusmods.com/users/974655
+
+  Contributor linked by original description: Schnips - https://www.nexusmods.com/fallout4/users/9752060
+
+  Contributor linked by original description: adamtasma - https://www.nexusmods.com/fallout4/users/2549919
+
+
+
+122. Military-Grade Cartridges - 5.56 [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/57854
+
+
+
+123. Militia NVG ( No PMC Requirement ) [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/68833
+
+  Contributor linked by original description: Utherien - https://www.nexusmods.com/fallout4/users/1891322
+
+
+
+124. MIRV fix [Enabled]
+
+  Original creator credit: Bradster
+
+  Source: https://www.nexusmods.com/fallout4/mods/44870
+
+  Contributor linked by original description: khoover - https://www.nexusmods.com/fallout4/users/257225
+
+
+
+125. Misty Pines Overhaul Faust [Enabled]
+
+  Original creator credit: MassShep
+
+  Faust (Perdition Sector integration and local edits)
+
+  Source: https://www.nexusmods.com/fallout4/mods/28990
+
+
+
+126. MK18 - Side Aim Framework Patch (Redux) [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+127. MK18 Armory Project [Enabled]
+
+  Original creator credit: SalientPhantom - EtCapra
+
+  Source: https://www.nexusmods.com/fallout4/mods/52424
+
+
+
+128. MK18 Armory Project Part Dos - Update [Enabled]
+
+  Original creator credit: SalientPhantom
+
+  Source: https://www.nexusmods.com/fallout4/mods/65872
+
+
+
+129. MK18 Armory Project Part Tres - 1K [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/74328
+
+
+
+130. MK18 CQBR [Enabled]
+
+  Included plugin-header credits: HyperX
+
+  Source: https://www.nexusmods.com/fallout4/mods/42000
+
+
+
+131. MK18 CQBR Reloads System [Enabled]
+
+  Included plugin-header credits: HyperX
+
+  Source: https://www.nexusmods.com/fallout4/mods/42000
+
+
+
+132. MK18 Deluxe (Faust Edit) [Enabled]
+
+  Included plugin-header credits: Drifter; Perdition Sector
+
+  Faust (Perdition Sector integration and local edits)
+
+  Source: https://www.nexusmods.com/fallout4/mods/52396
+
+  Contributor linked by original description: OhDeerSKR - https://www.nexusmods.com/fallout4/users/2255593
+
+  Contributor linked by original description: Subleader - https://www.nexusmods.com/fallout4/users/38602415
+
+  Contributor linked by original description: HeroicPie - https://www.nexusmods.com/Users/2990191
+
+  Contributor linked by original description: ZachTan - https://www.nexusmods.com/fallout4/users/23798399
+
+  Contributor linked by original description: EtCapra - https://www.nexusmods.com/users/99629138
+
+  Contributor linked by original description: EvTital - https://www.nexusmods.com/fallout4/users/52524006
+
+  Contributor linked by original description: LittleLight - https://www.nexusmods.com/fallout4/users/33082690
+
+
+
+133. MK18 Sound Replacer (Faust and Jug Edit) [Enabled]
+
+  Faust (Perdition Sector integration and local edits); Jug / Jugulator (local collaboration)
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/50605
+
+
+
+134. Mod Configuration Menu [Enabled]
+
+  Original creator credit: reg2k - Neanka - shadowslasher410
+
+  Source: https://www.nexusmods.com/fallout4/mods/21497
+
+  Contributor linked by original description: registrator2000 - https://www.nexusmods.com/fallout4/users/17152929/
+
+  Contributor linked by original description: Neanka - https://www.nexusmods.com/fallout4/users/6719842/
+
+  Contributor linked by original description: shadowslasher410 - https://www.nexusmods.com/fallout4/users/5694891/
+
+
+
+135. Modern Weapon Replacers - All-In-One Pack - FOMOD Installer [Enabled]
+
+  Original creator credit: cyanide4suicide
+
+  Included plugin-header credits: AnotherOne-RetroPaladin; HyperX; ajhakra
+
+  Source: https://www.nexusmods.com/fallout4/mods/33523
+
+  Contributor linked by original description: Click here to refer to the individual mod pages for each replacer - https://www.nexusmods.com/fallout4/users/5071909?tab=user+files
+
+
+
+136. Molotov Replacement [Enabled]
+
+  Original creator credit: AlturDrake
+
+  Source: https://www.nexusmods.com/fallout4/mods/12085
+
+
+
+137. More Active AI [Enabled]
+
+  Original creator credit: Glass and SMB92
+
+  Included plugin-header credits: SMB92
+
+  Source: https://www.nexusmods.com/fallout4/mods/38662
+
+  Contributor linked by original description: Glass's mods - https://www.nexusmods.com/fallout4/users/37064115?tab=user+files
+
+  Contributor linked by original description: SMB's mods - https://www.nexusmods.com/users/4304289?tab=user+files
+
+
+
+138. More Feral Ghouls. A Zombie Mod [Enabled]
+
+  Original creator credit: Oynlen and DeathByKitty
+
+  Source: https://www.nexusmods.com/fallout4/mods/43441
+
+
+
+139. More Rust - Washed Out Colours [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/42388
+
+  Contributor linked by original description: Hudddd - https://www.nexusmods.com/fallout4/users/43334457
+
+  Contributor linked by original description: DoubleYouC - https://www.nexusmods.com/fallout4/users/5045901
+
+
+
+140. Movement Speed Tweak - NPC Perdition [Enabled]
+
+  Included plugin-header credits: Corpz
+
+  Source: https://www.nexusmods.com/fallout4/mods/61599
+
+
+
+141. MP412 [Enabled]
+
+  Included plugin-header credits: ajhakra
+
+  Source: https://www.nexusmods.com/fallout4/mods/21827
+
+  Contributor linked by original description: ajhakra(me) - https://www.nexusmods.com/fallout4/users/4374995/?
+
+  Contributor linked by original description: Shiny Hax(robersonb1) - https://www.nexusmods.com/fallout4/users/6968084/?
+
+  Contributor linked by original description: Nightcall(firetruckboy2) - https://www.nexusmods.com/fallout4/users/11031818/?
+
+
+
+142. MP7 Sound Replacer [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+143. Murdering Chainsaw [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/12102
+
+
+
+144. MW Krueger [Enabled]
+
+  Original creator credit: Activision Infinity Ward - Chefs Camp
+
+  Source: https://www.nexusmods.com/fallout4/mods/46640
+
+  Contributor linked by original description: Kinzbern - https://www.nexusmods.com/fallout4/users/7181266
+
+  Contributor linked by original description: jmanumber1 - https://www.nexusmods.com/fallout4/users/3929345
+
+  Contributor linked by original description: OhDeerSKR - https://www.nexusmods.com/fallout4/users/2255593
+
+  Contributor linked by original description: Wanaming0 - https://www.nexusmods.com/users/4791731
+
+  Contributor linked by original description: Neto - https://www.nexusmods.com/fallout4/users/3798492
+
+  Contributor linked by original description: georgem1010 - https://www.nexusmods.com/newvegas/users/19549744
+
+
+
+145. MW2R - Shadow Company Update 1 New Loadout [Enabled]
+
+  Included plugin-header credits: Blyatman
+
+  Source: https://www.nexusmods.com/fallout4/mods/56031
+
+  Contributor linked by original description: Kinzbern - https://www.nexusmods.com/fallout4/users/7181266
+
+  Contributor linked by original description: jmanumber1 - https://www.nexusmods.com/fallout4/users/3929345
+
+  Contributor linked by original description: OhDeerSKR - https://www.nexusmods.com/fallout4/users/2255593
+
+  Contributor linked by original description: Wanaming0 - https://www.nexusmods.com/users/4791731
+
+  Contributor linked by original description: Jray86 - https://www.nexusmods.com/fallout4/users/56171692
+
+  Contributor linked by original description: LittleLight - https://www.nexusmods.com/users/33082690?tab=about+me
+
+
+
+146. No Bullet Tracers [Enabled]
+
+  Original creator credit: Bash001
+
+  Source: https://www.nexusmods.com/fallout4/mods/48396
+
+
+
+147. No more cash register sound [Enabled]
+
+  Original creator credit: LiquidBronze
+
+  Source: https://www.nexusmods.com/fallout4/mods/100
+
+
+
+148. No More Fake Puddles [Enabled]
+
+  Original creator credit: twizz0r
+
+  Included plugin-header credits: Christopher Schneider aka twizz0r
+
+  Source: https://www.nexusmods.com/fallout4/mods/17850
+
+  Contributor linked by original description: ousnius - https://www.nexusmods.com/fallout4/users/4291759
+
+
+
+149. No Power Armor Allowed [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/40700
+
+  Contributor linked by original description: Sweet6Shooter - https://www.nexusmods.com/fallout4/users/2443503
+
+
+
+150. No VATS Overhaul [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/25428
+
+
+
+151. NPC Accuracy Revised Faust & Jugulator tweaks [Enabled]
+
+  Faust (Perdition Sector integration and local edits); Jug / Jugulator (local collaboration)
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/58451
+
+
+
+152. NPC Drinking Fix [Enabled]
+
+  Original creator credit: Elzee
+
+  Source: https://www.nexusmods.com/fallout4/mods/53980
+
+
+
+153. Nuka World Novatron Assaultron Torso Fix [Enabled]
+
+  Original creator credit: Thanatos001
+
+  Source: https://www.nexusmods.com/fallout4/mods/18714
+
+
+
+154. Nuka-World - Fixes the East Entrance to Nuka-Town USA near Fizztop Mountain [Enabled]
+
+  Included plugin-header credits: MrTroubleMaker
+
+  Source: https://www.nexusmods.com/fallout4/mods/40513
+
+
+
+155. Nuka-World - Garden Terrace Ceiling Fixed By Monorail [Enabled]
+
+  Included plugin-header credits: MrTroubleMaker
+
+  Source: https://www.nexusmods.com/fallout4/mods/40513
+
+
+
+156. NukaCola and Beverages Chemist Fix [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/59508
+
+
+
+157. NukaCola and Beverages Fix [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/59508
+
+
+
+158. Overlays Framework [Enabled]
+
+  Included plugin-header credits: Scrivener07
+
+  Source: https://www.nexusmods.com/fallout4/mods/33347
+
+  Contributor linked by original description: Expired - https://www.nexusmods.com/users/2950481
+
+
+
+159. PANPC_Latest [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+160. Perdition Cambridge Vehicle Cleanup - Test [Enabled]
+
+  Included plugin-header credits: Perdition Sector
+
+  Faust (Perdition Sector integration and local edits)
+
+
+
+161. Perdition Concord Optimization - Test [Enabled]
+
+  Included plugin-header credits: Perdition Sector
+
+  Faust (Perdition Sector integration and local edits)
+
+
+
+162. Perdition Gameplay Settings (Faust) [Enabled]
+
+  Faust (Perdition Sector integration and local edits)
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+163. Perdition GPNVG Overlay - Test [Enabled]
+
+  Included plugin-header credits: Faust
+
+  Faust (Perdition Sector integration and local edits)
+
+
+
+164. Perdition Lexington Optimization - Test [Enabled]
+
+  Included plugin-header credits: Perdition Sector
+
+  Faust (Perdition Sector integration and local edits)
+
+
+
+165. Perdition Magnifier Toggle - Test [Enabled]
+
+  Included plugin-header credits: Faust
+
+  Faust (Perdition Sector integration and local edits)
+
+
+
+166. Perdition Menu [Enabled]
+
+  Faust (Perdition Sector integration and local edits)
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+167. Perdition Momentary Flashlight - Test [Enabled]
+
+  Included plugin-header credits: Faust
+
+  Faust (Perdition Sector integration and local edits)
+
+
+
+168. Perdition New Game - Test [Enabled]
+
+  Included plugin-header credits: Faust
+
+  Faust (Perdition Sector integration and local edits)
+
+
+
+169. Perdition North End Visibility - Test [Enabled]
+
+  Included plugin-header credits: Perdition Sector
+
+  Faust (Perdition Sector integration and local edits)
+
+
+
+170. Perdition Preservation Shelter Removal - Test [Enabled]
+
+  Included plugin-header credits: Perdition Sector
+
+  Faust (Perdition Sector integration and local edits)
+
+
+
+171. Perdition Sector Radio [Enabled]
+
+  Faust (Perdition Sector integration and local edits)
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+172. Perdition Shoreline Vehicle Cleanup - Test [Enabled]
+
+  Included plugin-header credits: Perdition Sector
+
+  Faust (Perdition Sector integration and local edits)
+
+
+
+173. Perdition Side Aim Startup Fix - Test [Optional / disabled]
+
+  Faust (Perdition Sector integration and local edits)
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+174. Perdition Soundtrack [Enabled]
+
+  Faust (Perdition Sector integration and local edits)
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+175. Perdition_Intro [Enabled]
+
+  Faust (Perdition Sector integration and local edits)
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+176. Perk VFX Removal [Enabled]
+
+  Included plugin-header credits: Crimsomrider
+
+  Source: https://www.nexusmods.com/fallout4/mods/24510
+
+
+
+177. Persistent Volume Sliders [Enabled]
+
+  Original creator credit: spacefiddle
+
+  Included plugin-header credits: spacefiddle
+
+  Source: https://www.nexusmods.com/fallout4/mods/58416
+
+
+
+178. PL-14 [Enabled]
+
+  Original creator credit: Nova
+
+  Source: https://www.nexusmods.com/fallout4/mods/42566
+
+  Contributor linked by original description: Team AsxasT - https://www.nexusmods.com/fallout4/users/478884
+
+  Contributor linked by original description: Ajhakra - https://www.nexusmods.com/users/4374995
+
+
+
+179. Polluted Climate 1.08 (Perdition Faust Edition) [Enabled]
+
+  Included plugin-header credits: MandragoraSprouts
+
+  Faust (Perdition Sector integration and local edits)
+
+  Source: https://www.nexusmods.com/fallout4/mods/33774
+
+
+
+180. Power Armor Ownership Fix (no more stealing) [Enabled]
+
+  Original creator credit: Valour549
+
+  Source: https://www.nexusmods.com/fallout4/mods/52315
+
+
+
+181. PP-91 Kedr [Enabled]
+
+  Included plugin-header credits: AnotherOne-RetroPaladin
+
+  Source: https://www.nexusmods.com/fallout4/mods/52506
+
+  Contributor linked by original description: wardaddy755 - https://www.nexusmods.com/fallout4/users/38713035
+
+  Contributor linked by original description: AnotherOne Mods - https://www.nexusmods.com/users/63765346?tab=user+files
+
+
+
+182. PreWar Binoculars [Enabled]
+
+  Original creator credit: a_blind_man
+
+  Source: https://www.nexusmods.com/fallout4/mods/17819
+
+  Contributor linked by original description: ShadeAnimator - https://www.nexusmods.com/fallout4/users/5591708/?
+
+
+
+183. PrivateProfileRedirector F4 - Faster game start (INI file cacher) [Enabled]
+
+  Original creator credit: Karandra
+
+  Source: https://www.nexusmods.com/fallout4/mods/33947
+
+
+
+184. Project Reality Footsteps FO4 1.7 BA2 [Enabled]
+
+  Original creator credit: HULKHOD3N x PR BF2 DevTeam
+
+  Included plugin-header credits: HULKHOD3N
+
+  Source: https://www.nexusmods.com/fallout4/mods/35904
+
+  Contributor linked by original description: Chikaws - https://www.nexusmods.com/fallout4/users/35671850
+
+
+
+185. PS Seraphim Custom Outfit [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+186. PX4 Storm [Enabled]
+
+  Original creator credit: GaigeStorm
+
+  Source: https://www.nexusmods.com/fallout4/mods/27681
+
+
+
+187. QuickTrade Redux [Enabled]
+
+  Original creator credit: Dylbill
+
+  Included plugin-header credits: registrator2000
+
+  Source: https://www.nexusmods.com/fallout4/mods/41101
+
+
+
+188. Radiant Clouds and Fogs [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/735
+
+
+
+189. RAW INPUT [Enabled]
+
+  Included plugin-header credits: IceKK
+
+  Source: https://www.nexusmods.com/fallout4/mods/27019
+
+
+
+190. Realistic Blood Textures [Enabled]
+
+  Included plugin-header credits: L00
+
+  Source: https://www.nexusmods.com/fallout4/mods/38494
+
+
+
+191. Realistic Bullet Cracks Fix [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/20144
+
+
+
+192. Realistic Ragdolls [Enabled]
+
+  Original creator credit: dDefinder
+
+  Included plugin-header credits: dDefinder
+
+  Source: https://www.nexusmods.com/fallout4/mods/5149
+
+
+
+193. Recoil Shake and Low Ammo Sounds [Enabled]
+
+  Original creator credit: Elzee
+
+  Included plugin-header credits: Elzee
+
+  Source: https://www.nexusmods.com/fallout4/mods/54741
+
+
+
+194. Remove Weapon Mods [Enabled]
+
+  Original creator credit: Narrrz
+
+  Source: https://www.nexusmods.com/fallout4/mods/10267
+
+
+
+195. Reverb and Ambiance Overhaul - ALL DLC [Enabled]
+
+  Included plugin-header credits: mm137
+
+  Source: https://www.nexusmods.com/fallout4/mods/10189
+
+
+
+196. River Fix [Enabled]
+
+  Original creator credit: Swyfter
+
+  Source: https://www.nexusmods.com/fallout4/mods/36762
+
+
+
+197. Roads Retexture [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/71142
+
+  Contributor linked by original description: Oynlen - https://www.nexusmods.com/fallout4/users/82235658
+
+  Contributor linked by original description: Styrbiorn - https://www.nexusmods.com/users/91836003?tab=about+me
+
+
+
+198. Russian Stimpack [Enabled]
+
+  Original creator credit: esteva2103
+
+  Source: https://www.nexusmods.com/fallout4/mods/55170
+
+
+
+199. Rusty Face Fix [Enabled]
+
+  Original creator credit: Seb263
+
+  Included plugin-header credits: Seb263
+
+  Source: https://www.nexusmods.com/fallout4/mods/31028
+
+
+
+200. RUTex for MK18 (Replacer) [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/38074
+
+  Contributor linked by original description: FX0x01 (HyperX) - https://www.nexusmods.com/fallout4/users/36471565
+
+  Contributor linked by original description: Donjunk (Neto) - https://www.nexusmods.com/fallout4/users/3798492
+
+
+
+201. S.T.A.L.K.E.R. Backpacks [Enabled]
+
+  Included plugin-header credits: ToaZen
+
+  Source: https://www.nexusmods.com/fallout4/mods/48264
+
+
+
+202. SARmod Easy [Enabled]
+
+  Included plugin-header credits: TheStuka666
+
+  Source: https://www.nexusmods.com/fallout4/mods/43123
+
+
+
+203. Satellite World Map Fixed [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/50927
+
+  Contributor linked by original description: FloorBelow - https://www.nexusmods.com/fallout4/users/2314089?tab=about+me
+
+  Contributor linked by original description: FloorBelow - https://www.nexusmods.com/fallout4/users/2314089
+
+  Contributor linked by original description: Sakura9 - https://www.nexusmods.com/fallout4/users/44663592?tab=about+me
+
+  Contributor linked by original description: ComradeMango76 - https://www.nexusmods.com/users/124779963
+
+  Contributor linked by original description: Feyawen - https://www.nexusmods.com/fallout4/users/4154782?tab=about+me
+
+  Contributor linked by original description: Crimsomrider - https://www.nexusmods.com/fallout4/users/4094222?tab=about+me
+
+  Contributor linked by original description: saisei - https://www.nexusmods.com/users/82552163
+
+
+
+204. Settlement Keywords Expanded v1.60 [Enabled]
+
+  Original creator credit: Sharlikran
+
+  Included plugin-header credits: Sharlikran
+
+  Source: https://www.nexusmods.com/fallout4/mods/12226
+
+  Contributor linked by original description: StuykGaming - https://www.nexusmods.com/fallout4/users/28106730
+
+
+
+205. Settlement Menu Manager [Enabled]
+
+  Included plugin-header credits: cadpnq
+
+  Source: https://www.nexusmods.com/fallout4/mods/24204
+
+  Contributor linked by original description: Whisper/Bionicyardiff - https://www.nexusmods.com/fallout4/users/56190202?tab=user+files
+
+  Contributor linked by original description: wscottling - https://www.nexusmods.com/fallout4/users/27977030
+
+  Contributor linked by original description: OpusGames - https://www.nexusmods.com/games/users/32614565
+
+  Contributor linked by original description: robboten - https://www.nexusmods.com/fallout4/users/6386765
+
+  Contributor linked by original description: Woodylicious - https://www.nexusmods.com/fallout4/users/2037333
+
+  Contributor linked by original description: wim95 - https://www.nexusmods.com/fallout4/users/1973417
+
+  Contributor linked by original description: spacetimebender - https://www.nexusmods.com/fallout4/users/45726682
+
+  Contributor linked by original description: vronykah - https://www.nexusmods.com/fallout4/users/41741235
+
+  Contributor linked by original description: nomadwarmachine - https://www.nexusmods.com/fallout4/users/10880023
+
+  Contributor linked by original description: MunkySpunk - https://www.nexusmods.com/fallout4/users/34367515
+
+  Contributor linked by original description: Evanpox - https://www.nexusmods.com/fallout4/users/28283990?tab=user+files
+
+  Contributor linked by original description: DAmanding - https://www.nexusmods.com/users/32180945
+
+  Contributor linked by original description: TakahashiThePimp - https://www.nexusmods.com/fallout4/users/12865100
+
+  Contributor linked by original description: DInozaurz - https://www.nexusmods.com/fallout4/users/23855544
+
+  Contributor linked by original description: Antistar - https://www.nexusmods.com/users/60908
+
+  Contributor linked by original description: kopfjagger - https://www.nexusmods.com/fallout4/users/50287141
+
+  Contributor linked by original description: Vanguardascendant - https://www.nexusmods.com/users/35281470?tab=user+files
+
+  Contributor linked by original description: mde0815 - https://www.nexusmods.com/fallout4/users/590692
+
+
+
+206. Side Aim Framework [Enabled]
+
+  Original creator credit: Xi Fei Li (original Side Aim Framework)
+
+  Included plugin-header credits: SigisFaithLeave
+
+
+
+207. SIG MCX Virtus - ESP ONLY - NO TACTICAL RELOAD [Enabled]
+
+  Included plugin-header credits: By Ms.Valerie and Dr.Drifter
+
+  Source: https://www.nexusmods.com/fallout4/mods/72477
+
+  Contributor linked by original description: UrbanRanger88 - https://www.nexusmods.com/fallout4/users/123165388?tab=friends
+
+  Contributor linked by original description: Drifter - https://www.nexusmods.com/users/56171692
+
+  Contributor linked by original description: Heroic - https://www.nexusmods.com/users/2990191
+
+  Contributor linked by original description: AbsoluteZero - https://www.nexusmods.com/users/6941830
+
+  Contributor linked by original description: Benis - https://www.nexusmods.com/users/58755271
+
+  Contributor linked by original description: Blyatman - https://www.nexusmods.com/fallout4/users/7181266
+
+  Contributor linked by original description: CRWREX - https://www.nexusmods.com/users/1955055
+
+  Contributor linked by original description: Majestic - https://www.nexusmods.com/users/75193778
+
+  Contributor linked by original description: Neto - https://www.nexusmods.com/fallout4/users/3798492?tab=about+me
+
+  Contributor linked by original description: Hyper - https://www.nexusmods.com/fallout4/users/36471565
+
+  Contributor linked by original description: Noodle - https://www.nexusmods.com/fallout4/users/96899848
+
+
+
+208. SIG MCX VIRTUS - MAIN FILES ONLY [Enabled]
+
+  Included plugin-header credits: By Ms.Valerie and Dr.Drifter
+
+  Source: https://www.nexusmods.com/fallout4/mods/72477
+
+  Contributor linked by original description: UrbanRanger88 - https://www.nexusmods.com/fallout4/users/123165388?tab=friends
+
+  Contributor linked by original description: Drifter - https://www.nexusmods.com/users/56171692
+
+  Contributor linked by original description: Heroic - https://www.nexusmods.com/users/2990191
+
+  Contributor linked by original description: AbsoluteZero - https://www.nexusmods.com/users/6941830
+
+  Contributor linked by original description: Benis - https://www.nexusmods.com/users/58755271
+
+  Contributor linked by original description: Blyatman - https://www.nexusmods.com/fallout4/users/7181266
+
+  Contributor linked by original description: CRWREX - https://www.nexusmods.com/users/1955055
+
+  Contributor linked by original description: Majestic - https://www.nexusmods.com/users/75193778
+
+  Contributor linked by original description: Neto - https://www.nexusmods.com/fallout4/users/3798492?tab=about+me
+
+  Contributor linked by original description: Hyper - https://www.nexusmods.com/fallout4/users/36471565
+
+  Contributor linked by original description: Noodle - https://www.nexusmods.com/fallout4/users/96899848
+
+
+
+209. SilentProtagonistF4SE [Enabled]
+
+  Original creator credit: carxt
+
+  Source: https://www.nexusmods.com/fallout4/mods/61732
+
+
+
+210. Simple Attack Reaction Speed [Enabled]
+
+  Original creator credit: i3ncore
+
+  Source: https://www.nexusmods.com/fallout4/mods/70754
+
+
+
+211. Simple Attack Reactions - No Stagger Perk [Enabled]
+
+  Included plugin-header credits: seldalore
+
+  Source: https://www.nexusmods.com/fallout4/mods/70629
+
+
+
+212. Simple Bounties [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/54842
+
+  Contributor linked by original description: Seddon4494 - https://www.nexusmods.com/fallout4/users/3945897
+
+
+
+213. Sinister Ambient Sound Main [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/46343
+
+
+
+214. Sinister Ambient Sound Night Version [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/46343
+
+
+
+215. SKK Combat Stalkers - MCM Settings Menu [Enabled]
+
+  Original creator credit: m8r98a4f2
+
+  Source: https://www.nexusmods.com/fallout4/mods/65337
+
+
+
+216. SKK Random Encounter Manager - MCM Settings Menu [Enabled]
+
+  Original creator credit: m8r98a4f2
+
+  Source: https://www.nexusmods.com/fallout4/mods/56580
+
+
+
+217. SKK Random Encounters [Enabled]
+
+  Included plugin-header credits: SKK50
+
+  Source: https://www.nexusmods.com/fallout4/mods/42081
+
+
+
+218. SKKCombatStalkers-Perdition [Enabled]
+
+  Original creator credit: SKKmods
+
+  Included plugin-header credits: SKK50
+
+  Source: https://www.nexusmods.com/fallout4/mods/57842
+
+
+
+219. SKKCombatStalkers_26.1 [Enabled]
+
+  Original creator credit: SKKmods
+
+  Included plugin-header credits: SKK50
+
+  Source: https://www.nexusmods.com/fallout4/mods/57842
+
+
+
+220. SKKFastStartNewGame [Enabled]
+
+  Included plugin-header credits: SKK50
+
+  Source: https://www.nexusmods.com/fallout4/mods/29227
+
+
+
+221. Slocum Joe Corporate HQ Reception Ceiling Fixed [Enabled]
+
+  Original creator credit: MrTroubleMaker
+
+  Included plugin-header credits: MrTroubleMaker
+
+  Source: https://www.nexusmods.com/fallout4/mods/40553
+
+
+
+222. SPAS 12 [Enabled]
+
+  Included plugin-header credits: sayaheca
+
+  Source: https://www.nexusmods.com/fallout4/mods/43414
+
+  Contributor linked by original description: WARDADDY - https://www.nexusmods.com/fallout4/users/38713035
+
+
+
+223. Springfield Armory M1A [Enabled]
+
+  Included plugin-header credits: HyperX
+
+  Source: https://www.nexusmods.com/fallout4/mods/41999
+
+
+
+224. Sprint Stuttering Fix Perdition [Enabled]
+
+  Original creator credit: AntoniX
+
+  Source: https://www.nexusmods.com/fallout4/mods/47760
+
+
+
+225. Standalone Workbenches [Enabled]
+
+  Included plugin-header credits: Whisper
+
+  Source: https://www.nexusmods.com/fallout4/mods/41832
+
+  Contributor linked by original description: Vanguardascendant - https://www.nexusmods.com/fallout4/users/35281470
+
+  Contributor linked by original description: mfvicli - https://www.nexusmods.com/fallout4/users/30516940
+
+
+
+226. Steyr AUG - 1.0 - 2K [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/43419
+
+  Contributor linked by original description: ShinyHaxorous - https://www.nexusmods.com/fallout4/users/6968084
+
+  Contributor linked by original description: Team AsxasT - https://www.nexusmods.com/fallout4/users/478884
+
+  Contributor linked by original description: Ajhakra - https://www.nexusmods.com/users/4374995
+
+
+
+227. Steyr Aug Sound Replacer [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+228. Subways of the Commonwealth [Enabled]
+
+  Included plugin-header credits: Recluse
+
+  Source: https://www.nexusmods.com/fallout4/mods/21527
+
+  Contributor linked by original description: ghostfc3s - https://www.nexusmods.com/fallout4/users/1186272
+
+  Contributor linked by original description: Eaodor - https://www.nexusmods.com/fallout4/users/25284114
+
+  Contributor linked by original description: MadMAX713 - https://www.nexusmods.com/fallout4/users/3944292/?tb=mods&pUp=1
+
+  Contributor linked by original description: Thuggysmurf - https://www.nexusmods.com/fallout4/users/14313259
+
+  Contributor linked by original description: Elianora - https://www.nexusmods.com/fallout4/users/3231858/?
+
+  Contributor linked by original description: dinozaurz - https://www.nexusmods.com/fallout4/users/23855544
+
+  Contributor linked by original description: Blazeda59 - https://www.nexusmods.com/fallout4/users/2365650/?
+
+  Contributor linked by original description: Tamayo831 - https://www.nexusmods.com/fallout4/users/5139587/?
+
+  Contributor linked by original description: zilav - https://www.nexusmods.com/fallout4/users/156622
+
+  Contributor linked by original description: jonwd7 - https://www.nexusmods.com/fallout4/users/2492841
+
+  Contributor linked by original description: ousnius - https://www.nexusmods.com/fallout4/users/4291759
+
+  Contributor linked by original description: greentea101 - https://www.nexusmods.com/fallout4/users/974272
+
+  Contributor linked by original description: xatmos - https://www.nexusmods.com/fallout4/users/92245
+
+
+
+229. Sunlight Alignment Tweaks [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/49613
+
+
+
+230. Survival Options (Faust Edit) [Enabled]
+
+  Included plugin-header credits: Jekod
+
+  Faust (Perdition Sector integration and local edits)
+
+  Source: https://www.nexusmods.com/fallout4/mods/14650
+
+
+
+231. Tactical Tablet [Enabled]
+
+  Included plugin-header credits: Pimp Crew
+
+  Source: https://www.nexusmods.com/fallout4/mods/55346
+
+
+
+232. Terrain Undersides [Enabled]
+
+  Included plugin-header credits: Sheson
+
+  Source: https://www.nexusmods.com/fallout4/mods/50837
+
+
+
+233. Third Person Aim Down Sights [Enabled]
+
+  Original creator credit: TheBeat69
+
+  Included plugin-header credits: TheBeat69/BestPJ
+
+  Source: https://www.nexusmods.com/fallout4/mods/26585
+
+
+
+234. TrueGrass [Enabled]
+
+  Original creator credit: L00
+
+  Included plugin-header credits: L00
+
+  Source: https://www.nexusmods.com/fallout4/mods/23469
+
+
+
+235. TRZ Zombies [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/5548
+
+
+
+236. Tweaked interior color an light [Enabled]
+
+  Included plugin-header credits: MandragoraSprouts
+
+  Source: https://www.nexusmods.com/fallout4/mods/33774
+
+
+
+237. Ultimate Hacking 4.2 [Enabled]
+
+  Original creator credit: alegendv1
+
+  Source: https://www.nexusmods.com/fallout4/mods/57287
+
+  Contributor linked by original description: phphones - https://www.nexusmods.com/fallout4/users/14300719
+
+
+
+238. Ultimate Lockpicking [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/56260
+
+
+
+239. Ultimate Window Overhaul [Enabled]
+
+  Original creator credit: UFRI
+
+  Source: https://www.nexusmods.com/fallout4/mods/43458
+
+  Contributor linked by original description: SLXJ - https://www.nexusmods.com/fallout4/users/2325998
+
+  Contributor linked by original description: Masterlix1982 - https://www.nexusmods.com/fallout4/users/46870918
+
+  Contributor linked by original description: Langley - https://www.nexusmods.com/fallout4/users/5568390
+
+  Contributor linked by original description: FlaconOil - https://www.nexusmods.com/fallout4/users/28584830
+
+  Contributor linked by original description: Ablaze666 - https://www.nexusmods.com/fallout4/users/4312368
+
+  Contributor linked by original description: luxor8071 - https://www.nexusmods.com/fallout4/users/50525966
+
+  Contributor linked by original description: christoph392008 - https://www.nexusmods.com/fallout4/users/7494883
+
+
+
+240. Ultra Interior Lighting [Enabled]
+
+  Included plugin-header credits: Greg (Gargorias) Manthey
+
+  Source: https://www.nexusmods.com/fallout4/mods/22101
+
+
+
+241. Unbogus Health Scaling (Perdition Faust Edit) [Enabled]
+
+  Original creator credit: Ethical Lune
+
+  Faust (Perdition Sector integration and local edits)
+
+  Source: https://www.nexusmods.com/fallout4/mods/24313
+
+
+
+242. Underwater Glass Fix [Enabled]
+
+  Original creator credit: Cv
+
+  Included plugin-header credits: blunce
+
+  Source: https://www.nexusmods.com/fallout4/mods/58671
+
+
+
+243. Uneducated Shooter - Leaning [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/56789
+
+  Contributor linked by original description: Fudgyduff - https://www.nexusmods.com/fallout4/users/5687342
+
+
+
+244. Unlimited Survival Mode - F4SE [Enabled]
+
+  Original creator credit: Kassent
+
+  Source: https://www.nexusmods.com/fallout4/mods/26163
+
+
+
+245. Unofficial Fallout 4 Patch [Enabled]
+
+  Original creator credit: The Unofficial Patch Project Team
+
+  Included plugin-header credits: Unofficial Patch Project Team
+
+  Source: https://www.nexusmods.com/fallout4/mods/4598
+
+
+
+246. Untacticool Sprint [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+
+
+247. Valentine Jaw Sync [Enabled]
+
+  Original creator credit: radbeetle
+
+  Included plugin-header credits: radbeetle
+
+  Source: https://www.nexusmods.com/fallout4/mods/42985
+
+
+
+248. Vault 81 - GOAT Sequence Patch [Enabled]
+
+  Original creator credit: CreatyChameleon
+
+  Source: https://www.nexusmods.com/fallout4/mods/44683
+
+
+
+249. Vault-Tec Lights Mesh Fix [Enabled]
+
+  Original creator credit: Anime_Otaku102
+
+  Source: https://www.nexusmods.com/fallout4/mods/17083
+
+  Contributor linked by original description: Petemichaelbabicki - https://www.nexusmods.com/fallout4/users/6406513
+
+  Contributor linked by original description: fadingsignal - https://www.nexusmods.com/fallout4/users/2546964/?
+
+
+
+250. Very Zen Dark Caves 2k [Enabled]
+
+  Original creator credit: Zen
+
+  Included plugin-header credits: Freso
+
+  Source: https://www.nexusmods.com/fallout4/mods/67844
+
+
+
+251. Volcanic Landscape [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/64078
+
+  Contributor linked by original description: Spiffyskytrooper - https://www.nexusmods.com/fallout4/users/13490405
+
+  Contributor linked by original description: Antony2002 - https://www.nexusmods.com/fallout4/users/39300860
+
+  Contributor linked by original description: Carnagefiend - https://www.nexusmods.com/fallout4/users/145723
+
+  Contributor linked by original description: Silverfox600 - https://www.nexusmods.com/users/4911415
+
+  Contributor linked by original description: T4gtr34um3r - https://www.nexusmods.com/users/8933251
+
+  Contributor linked by original description: Vurt - https://www.nexusmods.com/users/41808
+
+  Contributor linked by original description: Pfuscher - https://www.nexusmods.com/users/212132
+
+  Contributor linked by original description: Doodlezoid - https://www.nexusmods.com/fallout4/users/28038035
+
+  Contributor linked by original description: Velanimus - https://www.nexusmods.com/users/48598258
+
+  Contributor linked by original description: Hein84 - https://www.nexusmods.com/fallout4/users/3212020
+
+  Contributor linked by original description: L00ping - https://www.nexusmods.com/fallout4/users/918859
+
+  Contributor linked by original description: Winedave - https://www.nexusmods.com/skyrimspecialedition/users/52194591
+
+
+
+252. Wasteland Illumination [Enabled]
+
+  Original creator credit: Thaylar
+
+  Source: https://www.nexusmods.com/fallout4/mods/35498
+
+  Contributor linked by original description: ACAB1312 - https://www.nexusmods.com/users/18409759
+
+  Contributor linked by original description: lasthero92 - https://www.nexusmods.com/fallout4/users/2216959
+
+
+
+253. Weapon Debris Crash Fix [Enabled]
+
+  Original creator credit: Antonix35
+
+  Source: https://www.nexusmods.com/fallout4/mods/48078
+
+
+
+254. Wearable Backpacks and Pouches [Enabled]
+
+  Included plugin-header credits: Stndmunki
+
+  Source: https://www.nexusmods.com/fallout4/mods/3258
+
+  Contributor linked by original description: commodore777 - https://www.nexusmods.com/fallout4/users/2094013
+
+  Contributor linked by original description: d4n13lus - https://www.nexusmods.com/fallout4/users/6550021
+
+
+
+255. WTTO MCM Patch [Enabled]
+
+  Original mod author: not yet verified from the available sources.
+
+  Source: https://www.nexusmods.com/fallout4/mods/41899
+

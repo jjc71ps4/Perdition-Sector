@@ -1,0 +1,72 @@
+{
+  "tag": "updates-2026.12.10.1",
+  "update_id": "cambridge-magnifier-0.3.1",
+  "files": 4152,
+  "archive_bytes": 416232363,
+  "archive_sha256": "5c58af717d69648556e1a3ecc5fefd42bb7a31d5bf14f2e61911ef66c2934fbc",
+  "baseline_channel_sha256": "2f4b56bbb43a5431286feccbd5d339242e1eb0bba417c2dddf4ff457b5c10cb0",
+  "new_mods": [
+    "Garden of Eden Papyrus Script Extender 23.8 - Perdition",
+    "Perdition Magnifier Toggle - Test",
+    "Perdition Cambridge Vehicle Cleanup - Test",
+    "Perdition Preservation Shelter Removal - Test",
+    "Perdition Shoreline Vehicle Cleanup - Test"
+  ],
+  "new_plugins": [
+    "Perdition Magnifier Toggle.esp",
+    "PSCambridgeCleanup.esp",
+    "PSPreservationRemoval.esp",
+    "PSShorelineCleanup.esp",
+    "PSShelterParentFix.esp"
+  ],
+  "profile_changes": {
+    "schema_version": 1,
+    "enable_mods": [
+      "Garden of Eden Papyrus Script Extender 23.8 - Perdition",
+      "Perdition Magnifier Toggle - Test",
+      "Perdition Cambridge Vehicle Cleanup - Test",
+      "Perdition Preservation Shelter Removal - Test",
+      "Perdition Shoreline Vehicle Cleanup - Test"
+    ],
+    "disable_mods": [],
+    "enable_plugins": [
+      "Perdition Magnifier Toggle.esp",
+      "PSCambridgeCleanup.esp",
+      "PSPreservationRemoval.esp",
+      "PSShorelineCleanup.esp",
+      "PSShelterParentFix.esp"
+    ],
+    "settings": []
+  },
+  "accepted_native_sha256": "45e9d7ac9242b6c89b8277561db6f88a428afb58e87de89e3127c59729baf4c9",
+  "working_optic_and_recipe_records_retained": [
+    "mk18.esp:001F8A",
+    "mk18_deluxe.esp:000043",
+    "mk18.esp:001F8B",
+    "mk18_deluxe.esp:00001F"
+  ],
+  "base_snapshot_reuploaded": false,
+  "save_files_packaged": false,
+  "personal_keybinds_packaged": false,
+  "payload_archives": [
+    {
+      "filename": "Perdition_Cambridge_Magnifier_v0.3.1_Part1.zip",
+      "id": "cambridge-magnifier-0.3.1-part1",
+      "bytes": 278633221,
+      "unpacked_bytes": 471843105,
+      "sha256": "222b49247a2030ced96af63153afeddc2fd2701d2d0b9e0c01977dbf762bc6bc"
+    },
+    {
+      "filename": "Perdition_Cambridge_Magnifier_v0.3.1_Part2.zip",
+      "id": "cambridge-magnifier-0.3.1-part2",
+      "bytes": 137599164,
+      "unpacked_bytes": 230232972,
+      "sha256": "94eaadf5a36f8e68f5641c17a0312d1118ba6826b47b0a478f70ab31089f58e3"
+    }
+  ],
+  "update_ids": [
+    "cambridge-magnifier-0.3.1-part1",
+    "cambridge-magnifier-0.3.1-part2"
+  ],
+  "profile_enablement_after_all_parts": true
+}

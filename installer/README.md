@@ -1,4 +1,4 @@
-# Perdition Sector Setup 0.2.5-beta.1 - automatic Steam session recovery
+# Perdition Sector Setup 0.2.6-beta.1 - automatic Steam session recovery
 
 This installer downloads the existing 0.2.0-beta.1 Perdition build package from
 GitHub, then applies the small verified updates listed in its public beta channel.
@@ -66,7 +66,7 @@ Steam must still be available when playing a Steam copy of Fallout 4.
 The unchanged payload includes the confirmed 17 subway repairs, approved New
 Game/audio flow, automatic Jug settings and Side Aim, the cyan panoramic NVGs
 without grain, flashlight/radio fixes and compact splash launcher. Existing
-grass and NVG precipitation issues remain. Lexington and Concord/Museum repairs are delivered through the update channel.
+grass, NVG precipitation and museum floor issues remain outside this change.
 
 This is a test candidate: fixture and UI checks do not replace a fresh-PC
 installation/gameplay test. No full installation was run on the development PC.

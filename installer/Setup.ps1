@@ -11,13 +11,14 @@ public static class PerditionDisplay {
 '@
 [void][PerditionDisplay]::SetProcessDpiAwarenessContext([IntPtr](-4))
 Import-Module (Join-Path $PSScriptRoot 'Core\Installer.psm1') -Force
+. (Join-Path $PSScriptRoot 'Core\Credits.ps1')
 [Windows.Forms.Application]::EnableVisualStyles()
 $script:Worker=$null
 $script:SelectedGameValid=$false
 $requirement='Perdition Sector requires downgraded Fallout 4 version 1.10.163 with all six DLCs. Select the folder containing Fallout4.exe.'
 $screen=[Windows.Forms.Screen]::PrimaryScreen
 $form=New-Object Windows.Forms.Form
-$form.Text='Perdition Sector Setup 0.2.5-beta.1'
+$form.Text='Perdition Sector Setup 0.2.6-beta.1'
 $form.ClientSize=New-Object Drawing.Size(760,([Math]::Min(745,[Math]::Max(500,$screen.WorkingArea.Height-80))))
 $form.AutoScroll=$true
 $form.AutoScrollMinSize=New-Object Drawing.Size(740,735)
@@ -92,6 +93,12 @@ $install=Add-Button 'Install / Resume' 30 694 180
 $launch=Add-Button 'Launch Perdition Sector' 405 694 240
 $launch.Enabled=$false
 $close=Add-Button 'Close' 655 694 78
+$credits=Add-Button 'Credits' 610 30 122
+$credits.Name='CreditsButton';$credits.BringToFront()
+$credits.Add_Click({
+    $dialog=New-PSCreditsDialog -CreditsPath (Join-Path $PSScriptRoot 'Documentation\Credits.txt')
+    try { [void]$dialog.ShowDialog($form) } finally { $dialog.Dispose() }
+})
 
 function Update-GameSelection {
     $busy=$script:Worker -and -not $script:Worker.HasExited
@@ -209,6 +216,9 @@ $form.Add_Shown({
     }
 })
 if ($SmokeTest) {
+    $creditsDialog=New-PSCreditsDialog -CreditsPath (Join-Path $PSScriptRoot 'Documentation\Credits.txt')
+    if (-not $credits.Enabled -or $creditsDialog.Tag.Body.Text.Length -lt 1000) { throw 'Credits button or bundled credits text failed validation.' }
+    $creditsDialog.Dispose()
     $result=[ordered]@{title=$form.Text;controls=$form.Controls.Count;width=$form.ClientSize.Width;height=$form.ClientSize.Height;scrolling=$form.AutoScroll;defaultMode='existing';detectedGame=$detected;installEnabled=$install.Enabled;steamLoginEnabled=$username.Enabled;gameRequirement=$gameStatus.Text;githubPackageSelected=$true;packagePickerPresent=(@($form.Controls | Where-Object { $_ -is [Windows.Forms.TextBox] }).Count -ne 3);qrSelected=$qr.Checked}
     if (-not $detected) {
         $missingBlocked=-not $install.Enabled
